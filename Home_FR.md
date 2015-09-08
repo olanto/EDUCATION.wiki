@@ -1,5 +1,6 @@
 # Olanto Education
-
+## Historique
+Lors d'un workshop sur l'utilisation des outils d'Olanto à la conférence TAO2015 à Anger, nous avons testé l'idée de distribuer une version préinstallée. Les participants recevaient une clé USB sur laquelle se trouvait une machine virtuelle et le logiciel permettant d'exécuter. Au bout de 15 minutes, chaque participant avait sa propre version et pouvait explorer les outils. Nous avons complété cette installation afin d'expérimenter les principales phases lors de la traduction d'un document.
 ## Projet
 Ce projet a pour objectifs:
 *  De faciliter l'installation des outils d'aide à la traduction
