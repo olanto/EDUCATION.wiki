@@ -19,7 +19,7 @@ version 2.0: EN PREPARATION ! à télécharger  ([ici](http://srv3.olanto.org/do
 
 ### Décompresser
 
-Une fois le téléchargement fini, décompressez le dossier. Il contient la machine virtuelle, la documentation et le programme de virtualisation VirtualBox pour Windows (si vous avez un Mac ou autre, il faut aller sur le site d'Oracle pour télécharger la version appropriée ([site virtualbox](https://www.virtualbox.org/)
+Une fois le téléchargement fini, décompressez le dossier. Il contient la machine virtuelle, la documentation et le programme de virtualisation VirtualBox pour Windows (si vous avez un Mac ou autre, il faut aller sur le site d'Oracle pour télécharger la version appropriée: [site virtualbox](https://www.virtualbox.org/))
 
 ### Installer VirtualBox
 
@@ -31,7 +31,7 @@ Copier sur votre disque le contenu du dossier vm-olanto-labo (La machine peut ê
 
 Ouvrir le fichier vm-olanto-labo.vbox avec Vbox
 
-![VirtualBox start](![](https://github.com/olanto/EDUCATION/wiki/virtualboxstart.png))
+![VirtualBox start](![](https://github.com/olanto/EDUCATION/image/virtualboxstart.png))
 
 Démarrer la machine dans l'interface Vbox user:Olanto, password:x (à sécuriser si c'est nécessaire)
 
