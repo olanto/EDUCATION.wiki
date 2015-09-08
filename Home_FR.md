@@ -21,9 +21,9 @@ Ce projet a pour objectifs:
 * en ajoutant de nouvelles ressources (bitextes, glosssaires) dans github sous votre compte.
 
 ## Comment commencer?
-Je veux tester les outils 
-Je veux créer un environnement pour mes étudiants
-Je veux contribuer
+* Je veux tester les outils [->](How_to_install_FR) 
+* Je veux créer un environnement pour mes étudiants [->](How_to_share_FR) 
+* Je veux contribuer [->](How_to_contribute_FR) 
 
 
  
