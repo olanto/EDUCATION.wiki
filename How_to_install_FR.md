@@ -33,8 +33,12 @@ Ouvrir le fichier vm-olanto-labo.vbox avec Vbox. A ce stade, vous devez voir la 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/virtualboxstart.png)
 
-Démarrer la machine dans l'interface Vbox user:Olanto, password:x (à sécuriser si c'est nécessaire)
+Démarrer la machine dans l'interface Vbox
+* user:Olanto
+* password:x (à sécuriser si c'est nécessaire)
 
+![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/image/readytoexperiment.png)
 
+Voilà l'installation est terminée, nous sommes prêt pour utiliser les outils de TAO [>> Utiliser](how_to_use_FR)
 
 
