@@ -5,3 +5,6 @@
 [In English](Home_EN)
 
 [In French](Home_FR)
+
+Each new page must have a suffix _XX ( _EN for English, _FR for French)
+
