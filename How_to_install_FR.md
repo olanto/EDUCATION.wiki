@@ -30,8 +30,7 @@ Executer l'installeur de VirtualBox (Une installation standard avec les options 
 Copier sur votre disque le contenu du dossier vm-olanto-labo (La machine peut être exécutée directement sur une clé, mais c'est vraiment plus lent!)
 
 Ouvrir le fichier vm-olanto-labo.vbox avec Vbox
-
-![VirtualBox start](![](https://github.com/olanto/EDUCATION/image/virtualboxstart.png))
+![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/virtualboxstart.png)
 
 Démarrer la machine dans l'interface Vbox user:Olanto, password:x (à sécuriser si c'est nécessaire)
 
