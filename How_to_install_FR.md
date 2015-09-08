@@ -3,6 +3,8 @@
 Cette installation crée une empreinte minimum sur votre ordinateur (donc très facile à éliminer). Nous utilisons une machine virtuelle dans laquelle les outils sont déjà préinstallés.
 L'outil de virtualisation est VirtualBox qui est supportée sur Windows, Mac, ...
 
+### Télécharger
+
 version 1.1: à télécharger ([ici](http://srv3.olanto.org/download/education/OlantoForEducation.7z) 3Gb) contenu préinstallé:
 
 * myCAT: Concordancier et référencement
@@ -14,6 +16,8 @@ version 2.0: EN PREPARATION ! à télécharger  ([ici](http://srv3.olanto.org/do
 * myTERM: Gestion Terminologique
 * myPREP: Création de TMX
 * OmegaT: Editeur pour la traduction
+
+### Décompresser
 
 Une fois le téléchargement fini, décompressez le dossier. Il contient la machine virtuelle, la documentation et le programme de virtualisation VirtualBox pour Windows (si vous avez un Mac ou autre, il faut aller sur le site d'Oracle pour télécharger la version appropriée (
 
