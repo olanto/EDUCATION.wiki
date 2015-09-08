@@ -1,1 +1,62 @@
 # Utilisation des outils 
+
+(Vous avez installé les outils sinon voir [>> Installer](How_to_install_FR))
+
+Comment utiliser myCAT?
+-----------------------
+
+- Ouvrir le dossier de commandes de myCAT
+
+- Exécuter la commande RESTART.sh
+
+- mettre le mot de passe dans la console (x)
+
+- ouvrir le lien du navigateur de myCAT
+
+Comment utiliser myTerm?
+-----------------------
+
+- Exécuter la commande RESTART tomcat.sh
+
+- ouvrir le lien du navigateur de myTerm
+
+- user:demo password:demo
+- user:admin password:admin
+
+
+Comment importer/exporter avec myTerm?
+-----------------------
+
+- Ouvrir le dossier de commandes de myTerm
+
+- Exécuter la commande ImportExport.sh
+
+- Utiliser la console d'importation
+
+Comment utiliser myTerm?
+-----------------------
+
+- avoir préparer le corpus avec myCAT
+
+- Ouvrir le dossier TMX (éventuellement effacer le contenu des dossiers ENFR)
+
+- Ouvrir le dossier de commandes de myPREP
+
+- Exécuter la commande makeTMX.sh
+
+- Ouvrir le dossier TMX - les dossiers bilangues (ENFR) contiennent les TMX
+
+
+Comment utiliser OmegaT
+-----------------------
+
+- Exécuter la commande StartOmegaT.sh
+
+- ouvrir ou créer un nouveau projet
+
+- mettre le document à traduire dans le dossier source.
+
+- mettre les TMX dans tm
+
+- mettre les TBX dans glossaries
+
