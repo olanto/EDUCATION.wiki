@@ -12,12 +12,20 @@ Ce projet a pour objectifs:
 *  L'enseignant désirant expérimenter un travail collaboratif en TAO
 *  Le professionnel indépendant voulant explorer les possibilités de ces outils
 * Une organisation voulant   explorer les possibilités de ces outils
+
 ## Comment contribuer à ce projet?
-*  En installant et en utilisant ces outils
+* En installant et en utilisant ces outils
 * En ajoutant des informations dans ce wiki pour faciliter l'utilisation de ces outils
 * en traduisant ces pages dans d'autres langues
-* en proposant des nouvelles fonctionnalités ou des nouveaux outils dans l'installation de base.
+* en proposant des nouvelles fonctionnalités ou des nouveaux outils dans l'installation de base
+* en ajoutant de nouvelles ressources (bitextes, glosssaires) dans github sous votre compte.
+
 ## Comment commencer?
+Je veux tester les outils 
+Je veux créer un environnement pour mes étudiants
+Je veux contribuer
+
+
  
 
 
