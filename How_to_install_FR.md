@@ -15,5 +15,20 @@ version 2.0: EN PREPARATION ! à télécharger  ([ici](http://srv3.olanto.org/do
 * myPREP: Création de TMX
 * OmegaT: Editeur pour la traduction
 
+Une fois le téléchargement fini, décompressez le dossier. Il contient la machine virtuelle, la documentation et le programme de virtualisation VirtualBox pour Windows (si vous avez un Mac ou autre, il faut aller sur le site d'Oracle pour télécharger la version appropriée (
+
+- Installer sur votre PC (windows 7 ou 8.x) VirtualBox (un gestionnaire de virtualisation)
+  Pour Mac ou autre OS voir sur le site d'Oracle pour charger la bonne version
+
+- copier sur votre disque le contenu du dossier vm-olanto-labo 
+  La machine peut être exécutée directement sur la clé, mais c'est vraiment plus lent!
+
+- ouvrir le fichier vm-olanto-labo.vbox avec Vbox
+
+- démarrer la machine dans l'interface Vbox
+
+- user:Olanto, password:x (à sécuriser si c'est nécessaire)
+
+
 
 
