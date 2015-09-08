@@ -31,6 +31,8 @@ Copier sur votre disque le contenu du dossier vm-olanto-labo (La machine peut ê
 
 Ouvrir le fichier vm-olanto-labo.vbox avec Vbox
 
+![VirtualBox start](![](https://github.com/olanto/EDUCATION/wiki/virtualboxstart.png))
+
 Démarrer la machine dans l'interface Vbox user:Olanto, password:x (à sécuriser si c'est nécessaire)
 
 
