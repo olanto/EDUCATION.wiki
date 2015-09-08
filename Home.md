@@ -8,3 +8,5 @@
 
 Each new page must have a suffix _XX ( _EN for English, _FR for French)
 
+direct access to this page https://github.com/olanto/EDUCATION/wiki
+
