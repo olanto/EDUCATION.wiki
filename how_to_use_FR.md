@@ -13,6 +13,8 @@ Comment utiliser myCAT?
 
 - ouvrir le lien du navigateur de myCAT
 
+Comment ajouter des documents dans le concordncier?
+
 Comment utiliser myTerm?
 -----------------------
 
