@@ -14,3 +14,4 @@ Dans cette fenêtre, vous pouvez modifier la liste des claviers (supprimer, réo
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/image/addkeyboard2.png)
 
+Sélectionnez le clavier (le bouton preview permet de visualiser la disposition des touches). Finir l'action en Cliquant sur _Add_.
