@@ -2,6 +2,16 @@
 
 (Vous avez installé les outils sinon voir [>> Installer](How_to_install_FR))
 
+### Gérer l'environnement (Ubuntu)?
+
+* Changer/ajouter un clavier [>> ici](Manage_keyboard_FR))
+
+
+
+
+
+
+
 Comment utiliser myCAT?
 -----------------------
 
