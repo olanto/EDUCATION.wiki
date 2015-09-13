@@ -1,6 +1,6 @@
 # Utilisation des outils 
 
-(Vous avez installé les outils sinon voir [>> Installer](How_to_install_FR))
+(Vous avez installé la machine virtuelle sinon voir [>> Installer](How_to_install_FR))
 
 ### Gérer l'environnement (Ubuntu)?
 
