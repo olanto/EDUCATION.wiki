@@ -7,6 +7,7 @@ Dans le menu périphérique de la machine virtuelle (VM), on trouve un ensemble 
 ### Partage du presse-papier
 
 En acceptant le partage bidirectionnel, on peut copier/coller des contenus dans le presse-papier
+
 ![clipboard share](https://github.com/olanto/EDUCATION/blob/master/image/share1.png)
 
 ### Utilisation du glisser/déposer
