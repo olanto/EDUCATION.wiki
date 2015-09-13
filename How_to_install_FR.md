@@ -5,12 +5,7 @@ L'outil de virtualisation est VirtualBox qui est supportée sur Windows, Mac, ..
 
 ### Télécharger
 
-version 1.1: à télécharger ([ici](http://srv3.olanto.org/download/education/OlantoForEducation.7z) 3Gb) contenu préinstallé:
-
-* myCAT: Concordancier et référencement
-* myTERM: Gestion Terminologique
-
-version 2.0: EN PREPARATION ! à télécharger  ([ici](http://srv3.olanto.org/download/education/OlantoForEducation-2.0.7z) 3Gb) contenu préinstallé:
+version 2.0: EN PREPARATION CETTE VERSION VA EVOLUER RAPIDEMENT  !  à télécharger  ([ici](http://srv3.olanto.org/download/education/OlantoForEducation-2.0.7z) 3Gb) contenu préinstallé:
 
 * myCAT: Concordancier et référencement
 * myTERM: Gestion Terminologique
@@ -24,6 +19,7 @@ Une fois le téléchargement fini, décompressez le dossier. Il contient la mach
 ### Installer VirtualBox
 
 Executer l'installeur de VirtualBox (Une installation standard avec les options par défaut convient parfaitement)
+Normalement, nous avons documenté les points principaux pour une utilisation simplifiée de VirtualBox. Cependant, dans le dossier _documentation_ se trouve un manuel utilisateur complet (_VirtualBox_UserManual_fr_FR.pdf_)
 
 ### Démarrer la machine Olanto
 
