@@ -21,7 +21,7 @@ Dans le dossier _documents _de la VM, on trouve un sous-dossier _my_documents_, 
 
 Ceci permet de partager un dossier qui se trouve dans l'environnement hôte (A nouveau en cas de mise à jour de la VM, ce dossier restera intact).
 
-Ce partage se fait en deux étapes. La première consiste à définir quel dossier est partagé dans l'environnement hôte, en utilisant le menu _Réglage des dossiers partagés..._.
+Ce partage se fait en deux étapes. La première consiste à définir quel dossier est partagé dans l'environnement hôte, en utilisant l'item _Réglage des dossiers partagés..._.
 
 Ensuite, il convient d'éditer (ou ajouter) un dossier partagé. Celui-ci possède un nom _olantoVBOX_ et un chemin vers un dossier de l'hôte. voir image suivante pour les détails des paramètres.
 
@@ -30,6 +30,12 @@ Ensuite, il convient d'éditer (ou ajouter) un dossier partagé. Celui-ci possè
 La deuxième étape consiste a associer le partage à un dossier. Dans le dossier _documents _de la VM, on trouve une commande _Start Sharing_ qui effectue cela. Exécutez cette commande. Le dossier synchronisé est _ShareWithHost_. En ouvrant ce dossier, vous devez voir les documents du dossier partagé sur l'hôte.
 
 ![define client share](https://github.com/olanto/EDUCATION/blob/master/image/sharefolderclient.png)
+
+### Autres moyens
+
+* Associer une clé USB à la VM; Dans le menu périphérique de la machine virtuelle (VM), l'item _périphérique USB_ permet de capturer des médias connectés sur un port USB. En le connectant à la VM, il est déconnecté de l'hôte.
+
+* Utiliser DropBox; dans la VM, le client DropBox est déjà configuré.
 
 
 
