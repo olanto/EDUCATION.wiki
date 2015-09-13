@@ -6,4 +6,4 @@ Pour réinstaller ces "additifs", il suffit d'ouvrir le gestionnaire de fichier 
 
 ![Ready to experiment](https://github.com/olanto/EDUCATION/blob/master/image/vboxaddition.png)
 
-On voit se déroulez l'exécution du programme. A la fin quitter en fermant le terminal.
+On voit se dérouler l'exécution du programme. A la fin, quitter en fermant le terminal.
