@@ -4,7 +4,8 @@
 
 ### Gérer l'environnement (Ubuntu)?
 
-* Changer/ajouter un clavier [>> ici](Manage_keyboard_FR))
+* Changer/ajouter un clavier [>> ici](Manage_keyboard_FR)
+* Mettre à jour l'environnement de la VM [>> ici](Manage_VBOX_FR)
 
 
 
