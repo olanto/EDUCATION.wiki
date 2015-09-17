@@ -15,5 +15,8 @@ La machine Ubuntu est donc exécutée dans ce cadre. Elle-même a ses propres co
 
 ![ubuntu3](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu3.png)
 
+Le fonctionnement de l'interface est assez proche de ceux que vous avez déjà expérimentés. Intuitivement, vous allez retrouvez vos marques pour exécuter vos tâches. Une différence notable (pour les utilisateurs Windows) est que les contrôles des fenêtres se trouvent à gauche. Et aussi les fenêtres ne semblent pas avoir d'ascenceurs. Ces derniers apparaissent seulement si l'on va sur les bords droits et bas de la fenêtre.
+
 ![ubuntu4](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu4.png)
 
+Normalement ces informations sont suffisantes pour débuter. Au fur et à mesure, d'autres informations essentielles seront ajoutées si nécessaire.
