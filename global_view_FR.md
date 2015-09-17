@@ -1,6 +1,7 @@
 # Vue globale de la plate-forme
 
-Sur cette plate-forme TAO, nous avons réuni un ensemble de logiciels libres (myCAT, myTERM, myPREP distribués par la fondation Olanto). L'idée étant de pouvoir supporter une gestion complète du cycle de traduction.
+Sur cette plate-forme TAO, nous avons réuni un ensemble de logiciels libres (myCAT, myTERM, myPREP distribués par la fondation Olanto). L'idée étant de pouvoir supporter une gestion complète du cycle de traduction. Cette plate-forme est destinée aux enseignants, aux étudiants. Mais elle peut aussi être utilisé par des traducteurs professionnels.
+
 * Collecter des bitextes pour créer un corpus du domaine et les visualiser avec un concordancier
 * Faire le référencement des textes à traduire (trouver les documents du domaine)
 * Gérer des terminologies de domaines et les exporter au format TBX
@@ -30,9 +31,9 @@ myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importe
 
 ### OmegaT - Traduire dans un environnement adapté
 
-OmegaT est un éditeur destiné au traducteur. Il est aussi proposé en licence de logiciel libre ()[site officiel OmegaT](http://www.omegat.org/fr/omegat.html) est un logiciel qui propose toutes les fonctions standard d'un outil de TAO : création, importation et exportation de mémoires de traduction, correspondances partielles à partir des mémoires de traduction, recherche dans les glossaires, de même que dans les documents de référence et dans les concordances.
+OmegaT est un éditeur destiné au traducteur. Il est aussi proposé en licence de logiciel libre ([site officiel OmegaT](http://www.omegat.org/fr/omegat.html)) est un logiciel qui propose toutes les fonctions standard d'un outil de TAO : création, importation et exportation de mémoires de traduction, correspondances partielles à partir des mémoires de traduction, recherche dans les glossaires, de même que dans les documents de référence et dans les concordances.
 
-la fondation Olanto propose d'autres modules qui ne font pas partie de cette plate-forme
+La fondation Olanto propose d'autres modules qui ne font pas partie de cette plate-forme
 
 myMT est un outil de traduction automatique basé sur le logiciel libre de traduction statistique Moses.  myMT est composé de deux parties : les serveurs de traduction (back-end) et le serveur de gestion (front-end).  Sur les serveurs de traduction sont stockés les modèles de traduction et assurent la traduction. Le serveur de gestion assure le découpage en phrase des textes à traduire et gère les traductions en fonction des langues. Cette architecture permet de construire des infrastructures complexes possédant de nombreux serveurs de traduction permettant de traduire simultanément plusieurs phrases à la fois et de gérer plusieurs couples de langues.
 
