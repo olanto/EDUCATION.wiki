@@ -1,6 +1,6 @@
 # Très courte introduction à l'interface Ubuntu
 
-Nous ne donnons pas une information complète sur Ubuntu, nous ne donnons que les informations servant à utiliser correctement la plateforme de TAO.
+Nous ne donnons pas une information complète sur Ubuntu, nous ne donnons que les informations minimales servant à utiliser correctement la plateforme de TAO.
 Lorsque vous exécutez la machine virtuelle, vous voyez une fenêtre telle que celle-ci.
 
 ![ubuntu1](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu1.png)
@@ -10,7 +10,8 @@ La machine virtuel est exécutée dans le cadre de VirtualBox. La première lign
 
 ![ubuntu2](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu2.png)
 
-La machine Ubuntu est donc exécutée dans ce cadre. Elle-même a ses propres contrôles. 
+La machine Ubuntu est donc exécutée dans ce cadre. Elle-même a ses propres contrôles. A Gauche, se trouvent les applications les plus utiles pour la plateforme: l'explorateur de fichiers et le Navigateur Web ainsi que la corbeille. En haut se trouvent les icônes permettant de régler les paramètres du clavier et du réseau ainsi que l'icône de déconnexion. Voir aussi:
+* [Changer ou ajouter un clavier](Manage_keyboard_FR)
 
 ![ubuntu3](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu3.png)
 
