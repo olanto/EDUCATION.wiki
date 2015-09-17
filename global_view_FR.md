@@ -18,10 +18,13 @@ myCAT est un concordancier, c'est-à-dire un moteur de recherche qui, en plus d'
 * L'aligneur de textes affiche et aligne automatiquement les versions source et cible d'un document donné.
 * Le détecteur de citations compare un document à traduire avec l'ensemble des documents déjà traduits auparavant pour détecter d'éventuels passages repris. Il affiche et aligne ensuite les versions source et cible de ce document de référence.
 
+Exemple de recherche dans le corpus
 ![global1](https://github.com/olanto/EDUCATION/blob/master/image/global1.png)
 
+Exemple de résultat de référencement
 ![global2](https://github.com/olanto/EDUCATION/blob/master/image/global2.png)
 
+Exemple de statistiques de référencement
 ![global3](https://github.com/olanto/EDUCATION/blob/master/image/global3.png)
 
 ### myPREP - produire des mémoires de traduction TMX
@@ -31,20 +34,24 @@ myPREP est un aligneur de textes, c’est-à-dire un outil qui permet d’aligne
 * L’alignement de corpus comparables. Le résultat de l’alignement est un ensemble de pair de phrases associées à un score, le nombre de termes alignés, la longueur des phrases permettant un filtrage.
 * La production de bitextes (similaire à Terminotix)
 
+Exemple de fichier TMX produit par l'alignement
 ![global5](https://github.com/olanto/EDUCATION/blob/master/image/global5.png)
 
+Exemple de fichier Bitext produit par l'alignement
 ![global6](https://github.com/olanto/EDUCATION/blob/master/image/global6.png)
 
 ### myTERM - gérer des terminologies TBX
 
 myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importer des terminologies selon plusieurs formats. Il permet aussi l'édition de termes.
 
+Interface de recherche du gestionnaire de terminologie
 ![global4](https://github.com/olanto/EDUCATION/blob/master/image/global4.png)
 
 ### OmegaT - Traduire dans un environnement adapté
 
 OmegaT est un éditeur destiné au traducteur. Il est aussi proposé en licence de logiciel libre ([site officiel OmegaT](http://www.omegat.org/fr/omegat.html)) est un logiciel qui propose toutes les fonctions standard d'un outil de TAO : création, importation et exportation de mémoires de traduction, correspondances partielles à partir des mémoires de traduction, recherche dans les glossaires, de même que dans les documents de référence et dans les concordances.
 
+Environnement d'édition de la traduction incluant les TMX et les glossaires
 ![global7](https://github.com/olanto/EDUCATION/blob/master/image/global7.png)
 
 ### Autres modules
