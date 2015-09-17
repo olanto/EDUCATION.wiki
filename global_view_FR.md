@@ -1,0 +1,21 @@
+# Vue globale de la plate-forme
+
+myCAT est un concordancier, c'est-à-dire un moteur de recherche qui, en plus d'afficher des documents pertinents, montre également leur traduction (s'ils ont déjà été traduits) et aligne automatiquement les versions en langue source et en langue cible sur les occurrences des termes recherchés. myCAT comporte deux modules :
+* L'aligneur de textes affiche et aligne automatiquement les versions source et cible d'un document donné.
+* Le détecteur de citations compare un document à traduire avec l'ensemble des documents déjà traduits auparavant pour détecter d'éventuels passages repris. Il affiche et aligne ensuite les versions source et cible de ce document de référence.
+
+myPREP est un aligneur de textes, c’est-à-dire un outil qui permet d’aligner automatique deux à deux les documents dans un corpus multilingue. Le résultat de l’alignement est une mémoire de traduction au format TMX. L’alignement se fait au niveau phrase. myPREP permet aussi : 
+* la production de corpus d’entraînement pour la traduction statistique (format Moses). Ces corpus sont divisés en plusieurs parties permettant l’entraînement, le réglage et l’évaluation.
+* L’alignement de corpus comparables. Le résultat de l’alignement est un ensemble de pair de phrases associées à un score, le nombre de termes alignés, la longueur des phrases permettant un filtrage.
+* La production de bitextes (similaire à Terminotix)
+
+myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importer des terminologies selon plusieurs formats.
+
+OmegaT est un éditeur destiné au traducteur. Il est aussi proposé en licence de logiciel libre ()[site officiel OmegaT](http://www.omegat.org/fr/omegat.html) est un logiciel qui propose toutes les fonctions standard d'un outil de TAO : création, importation et exportation de mémoires de traduction, correspondances partielles à partir des mémoires de traduction, recherche dans les glossaires, de même que dans les documents de référence et dans les concordances.
+
+myMT est un outil de traduction automatique basé sur le logiciel libre de traduction statistique Moses.  myMT est composé de deux parties : les serveurs de traduction (back-end) et le serveur de gestion (front-end).  Sur les serveurs de traduction sont stockés les modèles de traduction et assurent la traduction. Le serveur de gestion assure le découpage en phrase des textes à traduire et gère les traductions en fonction des langues. Cette architecture permet de construire des infrastructures complexes possédant de nombreux serveurs de traduction permettant de traduire simultanément plusieurs phrases à la fois et de gérer plusieurs couples de langues.
+
+How2Say permet d’explorer un corpus multilingue pour en extraire les traductions terminologiques selon une méthode statistique.
+
+
+
