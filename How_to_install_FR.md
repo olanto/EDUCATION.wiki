@@ -5,7 +5,7 @@ L'outil de virtualisation est VirtualBox qui est supportée sur Windows, Mac, ..
 
 ### Télécharger
 
-version 2.0: EN PREPARATION CETTE VERSION VA EVOLUER RAPIDEMENT  !  à télécharger  ([ici](http://srv3.olanto.org/download/education/OlantoForEducation-2.0.7z) 3Gb) contenu préinstallé:
+version 2.0: EN PREPARATION CETTE VERSION VA EVOLUER RAPIDEMENT  !  à télécharger  ([ici](http://srv3.olanto.org/download/education/OlantoForEducation-2.0.7z) 4Gb) contenu préinstallé:
 
 * myCAT: Concordancier et référencement
 * myTERM: Gestion Terminologique
