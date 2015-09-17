@@ -5,10 +5,12 @@ Lorsque vous exécutez la machine virtuelle, vous voyez une fenêtre telle que c
 
 ![ubuntu1](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu1.png)
 
-La machine virtuel est exécutée dans le cadre de VirtualBox. La première ligne de menu et la dernière ligne d'icônes permettent de régler l'intégration de la machine virtuelle dans la machine hôte (votre PC). Voir: 
+La machine virtuel est exécutée dans le cadre de VirtualBox. La première ligne de menu et la dernière ligne d'icônes permettent de régler l'intégration de la machine virtuelle dans la machine hôte (votre PC). Les activités qui nécessitent l'utilisation de ces menus: 
 *  [Comment partager des documents?](How_to_share_documents_FR)
 
 ![ubuntu2](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu2.png)
+
+La machine Ubuntu est donc exécutée dans ce cadre. Elle-même a ses propres contrôles. 
 
 ![ubuntu3](https://github.com/olanto/EDUCATION/blob/master/image/ubuntu3.png)
 
