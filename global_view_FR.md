@@ -33,6 +33,8 @@ myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importe
 
 OmegaT est un éditeur destiné au traducteur. Il est aussi proposé en licence de logiciel libre ([site officiel OmegaT](http://www.omegat.org/fr/omegat.html)) est un logiciel qui propose toutes les fonctions standard d'un outil de TAO : création, importation et exportation de mémoires de traduction, correspondances partielles à partir des mémoires de traduction, recherche dans les glossaires, de même que dans les documents de référence et dans les concordances.
 
+### Autres modules
+
 La fondation Olanto propose d'autres modules qui ne font pas partie de cette plate-forme
 
 myMT est un outil de traduction automatique basé sur le logiciel libre de traduction statistique Moses.  myMT est composé de deux parties : les serveurs de traduction (back-end) et le serveur de gestion (front-end).  Sur les serveurs de traduction sont stockés les modèles de traduction et assurent la traduction. Le serveur de gestion assure le découpage en phrase des textes à traduire et gère les traductions en fonction des langues. Cette architecture permet de construire des infrastructures complexes possédant de nombreux serveurs de traduction permettant de traduire simultanément plusieurs phrases à la fois et de gérer plusieurs couples de langues.
