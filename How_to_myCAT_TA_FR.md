@@ -12,6 +12,7 @@ myCAT est un concordancier, c'est-à-dire un moteur de recherche qui, en plus d'
 
 
 ### Comment ajouter des documents dans le concordancier?
+[voir gérer le corpus](How_to_manage_corpus_FR)
 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
