@@ -99,11 +99,21 @@ L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
-** Rechercher un fichier par son nom**
+**Rechercher un fichier par son nom**
 
 Si l'on clique sur le bouton GO alors que le champ est vide, le système montre les premiers fichiers du corpus. Dès qu'une expression de recherche commence par /, elle est interprétée comme une recherche sur les noms de fichiers. On utilise aussi le caractère joker (*) pour effectuer les recherches. Dans notre exemple avec _/\*RES\*_, on recherche tous les fichiers qui contiennent _RES_.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat13.png)
+
+**Rechercher une expression exact**
+
+Si l'expression recherchée doit être exactement celle que l'on trouve dans le document, alors il faut mettre des " (quote) autour de l'expression. Ceci permet d'éviter que les mots outils disparaissent de la requête. La requête _information for users_ recherche _information_ suivi de _users_, car le terme _for_ est un mots outils. Les expression _information from users_ ou _information to users_ font donc potentiellement parties des résultats car _from _et _to _sont aussi des mots outils. En plaçant  _"information for users"_ entre guillemets, on s'assure que le mot for sera dans les expressions trouvées.
+
+**Opérateurs de recherche**
+
+
+
+
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat14.png)
 
