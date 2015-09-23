@@ -67,7 +67,6 @@ Il est aussi possible de faire des recherches à l'intérieur d'un document part
 
 Dans notre cas, nous avions recherché _human rights instruments_
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
 
 Le bouton _Original_ permet de retrouver l'original du document (.odt, doc, pdf).
 
@@ -75,9 +74,12 @@ Les boutons <<, >>, Search, Align, Original sont activables dans le contexte du 
 
 Seul le bouton Save est du coté du document source. Il permet de téléchargé un .zip avec toutes les versions (toutes langues) d'un documents. le nom du .zip est celui du document.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
+![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
+
 
 Le contenu du document contient toutes langues disponibles pour ce document.
+
+![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
