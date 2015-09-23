@@ -16,6 +16,8 @@ Le concordancier est un outil "Web Based". Il est donc accessible comme une page
 
 Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_.
 
+![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
+
 ### première approche
 
 Le concordancier est extrêmement simple à utiliser: l'utilisateur définit les langues source et cible (éventuellement une collection spécifique) ainsi que l'expression recherchée. la recherche est lancée avec le bouton _GO_.
@@ -24,7 +26,7 @@ Le concordancier est extrêmement simple à utiliser: l'utilisateur définit les
 
 Premièrement sélectionnez la langue source et cible proposé dans la liste. Les langues sont spécifiés par la codification ISO-639-1 code:   EN: English   ES: Spanish   FR: French, etc.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
+![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat2.png)
 
 **Spécifier les collections pour la recherche**
 
@@ -32,7 +34,6 @@ Premièrement sélectionnez la langue source et cible proposé dans la liste. Le
 
 
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat2.png)
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat3.png)
 
