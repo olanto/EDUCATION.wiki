@@ -99,6 +99,10 @@ L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
+** Rechercher un fichier par son nom**
+
+Si l'on clique sur le bouton GO alors que le champ est vide, le système montre les premiers fichiers du corpus. Dès qu'une expression de recherche commence par /, elle est interprétée comme une recherche sur les noms de fichiers. On utilise aussi le caractère joker (*) pour effectuer les recherches. Dans notre exemple avec _/\*RES\*_, on recherche tous les fichiers qui contiennent _RES_.
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat13.png)
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat14.png)
