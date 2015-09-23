@@ -93,7 +93,7 @@ Il est possible de rechercher un terme contenant le * qui agit comme un caractè
 
 Il est possible d'ajouter plusieurs joker dans le mot:
 * la recherche de _*condition_* peut retrouver: _condition, conditioned, preconditioning,_ etc.
-* la recherche de _*con*ition*_ peut retrouver: _condition, contrition, conditioned, preconditioning_, etc.
+* la recherche de _\*con\*ition*_ peut retrouver: _condition, contrition, conditioned, preconditioning_, etc.
 
 L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion de la requête en plaçant la souris sur le bouton _GO_.
 
