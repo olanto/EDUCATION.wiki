@@ -30,14 +30,17 @@ Premièrement sélectionnez la langue source et cible proposé dans la liste. Le
 
 **Spécifier les collections pour la recherche**
 
-Premièrement sélectionnez la langue source et cible proposé dans la liste. Les langues sont spécifiés par la codification ISO-639-1 code:   EN: English   ES: Spanish   FR: French, etc.
-
-
-
+A l'ouverture, aucune collection n'est sélectionnée (_No Col._). La recherche se fait sur l'ensemble des documents. En cliquant sur le bouton _No Col._, il est possible de spécifier une ou plusieurs collections pour restreindre la recherche. Par exemple WIPO/PLT.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat3.png)
 
+En cliquant sur le bouton _Set Selection_, la fenêtre se ferme et le bouton change de nom et indique que des collections sont sélectionnnées (_Col. Set_).
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat4.png)
+
+On peut sélectionner plusieurs collections. Il faut savoir que l'ordre des "clics" va influencer l'ordre d'affichage des résultats. Les documents appartenant à une collection sélectionner avant une autre seront placés en tête de liste. Ceci permet de donner une préférence à certaines collections.
+
+### Les termes recherchés et les expressions de recherche
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat5.png)
 
