@@ -40,11 +40,18 @@ En cliquant sur le bouton _Set Selection_, la fenêtre se ferme et le bouton cha
 
 On peut sélectionner plusieurs collections. Il faut savoir que l'ordre des "clics" va influencer l'ordre d'affichage des résultats. Les documents appartenant à une collection sélectionner avant une autre seront placés en tête de liste. Ceci permet de donner une préférence à certaines collections.
 
-### Les termes recherchés et les expressions de recherche
-
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat5.png)
 
+Pour supprimer le filtre des collections, il suffit d'ouvrir la boîte des collections et de cliquer sur le bouton _Clear selection_. Pour la suite, on suppose que le filtre n'est pas actif.
+
+### Les termes recherchés et les expressions de recherche
+
+En entrant _human rights_ dans le champ de la recherche et en cliquant sur le bouton _GO_. On déclenche la recherche pour les langues spécifiées (ici EN->FR). Les documents résultats sont affichés dans la _Hit List_. En cliquant sur un document particulier, il s'affiche dans les deux langues et se positionne sur la première expression rencontrée dans le document source. Le document cible s'aligne sur le même passage (qui peut être mis dans le presse-papier pour être utilisé dans l'édition de traduction)
+
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat6.png)
+
+Le nombre de documents affichés dans la liste de résultat est limité à 200 (par défaut). Le nom et son chemin peuvent être visualisé en positionnant la souris sur le document. 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat7.png)
 
