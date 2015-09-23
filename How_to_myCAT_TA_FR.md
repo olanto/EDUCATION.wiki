@@ -14,7 +14,7 @@ myCAT est un concordancier, c'est-à-dire un moteur de recherche qui, en plus d'
 
 Le concordancier est un outil "Web Based". Il est donc accessible comme une page d'un site (En réglant, les paramètres réseau de la machine virtuelle, il est possible de publier l'application sur le réseau et d'accéder à myCAT depuis d'autres postes de travail). L'application est supportée par différent Browser Internet Explorer, Firefox, Chrome, Safari, ...
 
-Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_.
+Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_ Et de choisir une langue pour l'interface (_User Lang_). Pour éviter de créer des images pour chaque langue, nous commentons uniquement l'interface en anglais.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
 
@@ -55,13 +55,29 @@ Le nombre de documents affichés dans la liste de résultat est limité à 200 (
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat7.png)
 
+En cliquant sur le nom du document, on affiche les deux documents côte à côte. le focus est mis sur la première occurrence trouvée de l'expression recherchée. En bas dans la fenêtre de message est affiché le nombre d'occurrences (xx/55 dans notre cas). Les boutons _<<_ et _>>_ permettent de passer d'une occurrence à l'autre.
+
+Dans la figure si dessous, bien que l'utilisateur avait recherché _human rights_, il a sélectionné une autre expression dans le texte source _Fundamental Freedoms_. Il est possible de réaligner les deux documents sur ce passage en utilisant le bouton _Align_.
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat8.png)
+
+Il est aussi possible de faire des recherches à l'intérieur d'un document particulier en utilisant le bouton _Search_ qui affiche un fenêtre pour saisir le texte de la recherche. A nouveau les documents sont alignés si la recherche trouve l'expression. 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat9.png)
 
+Dans notre cas, nous avions recherché _human rights instruments_
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
 
+Le bouton _Original_ permet de retrouver l'original du document (.odt, doc, pdf).
+
+Les boutons <<, >>, Search, Align, Original sont activables dans le contexte du document source et dans celui du document cible.
+
+Seul le bouton Save est du coté du document source. Il permet de téléchargé un .zip avec toutes les versions (toutes langues) d'un documents. le nom du .zip est celui du document.
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
+
+Le contenu du document contient toutes langues disponibles pour ce document.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
