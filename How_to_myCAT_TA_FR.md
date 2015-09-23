@@ -68,7 +68,7 @@ Il est aussi possible de faire des recherches à l'intérieur d'un document part
 Dans notre cas, nous avions recherché _human rights instruments_
 
 
-Le bouton _Original_ permet de retrouver l'original du document (.odt, doc, pdf).
+Le bouton _Original_ permet de retrouver l'original du document (.odt, doc, pdf) et de l'afficher dans le navigateur si ce dernier supporte l'affichage du type du document.
 
 Les boutons <<, >>, Search, Align, Original sont activables dans le contexte du document source et dans celui du document cible.
 
@@ -76,10 +76,26 @@ Seul le bouton Save est du coté du document source. Il permet de téléchargé 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
 
-
 Le contenu du document contient toutes langues disponibles pour ce document.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
+
+### Recherches avancées
+
+Les recherches simple permettent de recherché des expressions simples (qui peuvent comprendre des chiffres) les apostrophes et les mots outils (stopword) sont éliminés de la recherche.
+
+**Utiliser le caractère joker (wildcard *)**
+
+Il est possible de rechercher un terme contenant le * qui agit comme un caractère joker.Le caractère joker peut être ajouter n'importe où dans le mot:
+* la recherche de _global_* peut retrouver: _global_, _globalized_, _globalization_, etc.
+* la recherche de _*conditioning_ peut retrouver: _conditioning_, _preconditioning_, _reconditioning_, etc.
+* la recherche de _labo*r_ peut retrouver: _labor _et _labour_.
+
+Il est possible d'ajouter plusieurs joker dans le mot:
+* la recherche de _*condition_* peut retrouver: _condition, conditioned, preconditioning,_ etc.
+* la recherche de _*con*ition*_ peut retrouver: _condition, contrition, conditioned, preconditioning_, etc.
+
+L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion de la requête en plaçant la souris sur le bouton _GO_.
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
