@@ -27,6 +27,18 @@ La concordance entre documents traduits pour des langues différentes se fait en
 
 Les glossaires (documents avec plusieurs langues) sont mis dans le dossier _Glossaries_ qui peut lui aussi avoir sa propre organisation. Les glossaires possèdent plusieurs suffixes, par exemple si vous avez un glossaire de termes français, arabe, russe  _DictMécanique.doc_. Ce document doit être renommé _DictMécanique\_FR\_AR\_RU.doc_.
 
+**Indexer les nouveaux documents**
+
+Dans le dossier _myCAT _sur le bureau se trouve un lien _myCAT commands_ pointant vers le dossier ou se trouve le les commandes de myCAT. Les commandes écrites en majuscule sont les commandes principales. Nous avons:
+* _RESTART_ : relance le service myCAT sans indexer les documents.
+* _UPDATE and RESTART_ : ajoute à l'index courant, les documents et relance le service myCAT sans indexer les documents.
+* _CLEAR, UPDATE and RESTART_ : recrée complètement la structure de l'index et ajoute à l'index courant, les documents et relance le service myCAT sans indexer les documents.
+
+Il faut donc utiliser la deuxième ou troisième commandes pour ajouter les documents.
+
+
+
+
 
 
 
