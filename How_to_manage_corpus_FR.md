@@ -2,7 +2,7 @@
 
 **Où mettre les documents**
 
-Dans le dossier _myCAT _sur le bureau se trouve un lien _myCAT docs_ pointant vers le dossier ou se trouve le corpus.
+Dans le dossier _myCAT_ sur le bureau se trouve un lien _myCAT docs_ pointant vers le dossier ou se trouve le corpus.
 
 On peut aussi retrouver ce dossier depuis _home/MYCAT/corpus_. Dans ce dossier, on trouve 4 dossiers.
 * _docs _: c'est ici que l'on doit ajouter des documents pour le concordancier
@@ -29,7 +29,7 @@ Les glossaires (documents avec plusieurs langues) sont mis dans le dossier _Glos
 
 **Indexer les nouveaux documents**
 
-Dans le dossier _myCAT _sur le bureau se trouve un lien _myCAT commands_ pointant vers le dossier ou se trouve le les commandes de myCAT. Les commandes écrites en majuscule sont les commandes principales. Nous avons:
+Dans le dossier _myCAT_ sur le bureau se trouve un lien _myCAT commands_ pointant vers le dossier ou se trouve le les commandes de myCAT. Les commandes écrites en majuscule sont les commandes principales. Nous avons:
 * _RESTART_ : relance le service myCAT sans indexer les documents.
 * _UPDATE and RESTART_ : ajoute à l'index courant, les documents et relance le service myCAT sans indexer les documents.
 * _CLEAR, UPDATE and RESTART_ : recrée complètement la structure de l'index et ajoute à l'index courant, les documents et relance le service myCAT sans indexer les documents.
