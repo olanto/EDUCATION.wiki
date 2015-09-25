@@ -120,12 +120,12 @@ Les exemples que nous avons vus étaient du type Term1 Term2 ... TermN où impli
 * _"exact expression" CLOSE "exact expression"_ : les documents trouvés possèdent les deux expressions exacts et elles sont proches, quelques mots les séparent.
 
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat14.png)
+### Plus sur myCAT
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat15.png)
+Comment utiliser le corpus pour le référencement? (le bouton QD amène au référenceur)
+[référencemement](How_to_myCAT_QD_FR)
 
-
-### Comment ajouter des documents dans le concordancier?
+Comment ajouter des documents dans le concordancier?
 [voir gérer le corpus](How_to_manage_corpus_FR)
 
 
