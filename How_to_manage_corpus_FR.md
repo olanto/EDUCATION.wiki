@@ -23,9 +23,9 @@ La structuration des dossiers permettra donc d'organiser les domaines des docume
 
 **Gérer les langues**
 
-La concordance entre documents traduits pour des langues différentes se fait en ajoutant un suffixe _XX au nom du document. Par exemple, si j'ai le document _ManuelUtilisateur.doc_ en français, arabe, russe et anglais. Les documents: _ManuelUtilisateur_AR.doc, ManuelUtilisateur_FR.doc, ManuelUtilisateur_RU.doc et ManuelUtilisateur_EN.doc_ seront tous mis dans le même dossier.
+La concordance entre documents traduits pour des langues différentes se fait en ajoutant un suffixe \_XX au nom du document. Par exemple, si j'ai le document _ManuelUtilisateur.doc_ en français, arabe, russe et anglais. Les documents: _ManuelUtilisateur\_AR.doc, ManuelUtilisateur\_FR.doc, ManuelUtilisateur\_RU.doc et ManuelUtilisateur_EN.doc_ seront tous mis dans le même dossier.
 
-Les glossaires (documents avec plusieurs langues) sont mis dans le dossier _Glossaries_ qui peut lui aussi avoir sa propre organisation. Les glossaires possèdent plusieurs suffixes, par exemple si vous avez un glossaire de termes français, arabe, russe  _DictMécanique.doc_. Ce document doit être renommé _DictMécanique_FR_AR_RU.doc_.
+Les glossaires (documents avec plusieurs langues) sont mis dans le dossier _Glossaries_ qui peut lui aussi avoir sa propre organisation. Les glossaires possèdent plusieurs suffixes, par exemple si vous avez un glossaire de termes français, arabe, russe  _DictMécanique.doc_. Ce document doit être renommé _DictMécanique\_FR\_AR\_RU.doc_.
 
 
 
