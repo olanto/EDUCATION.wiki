@@ -97,6 +97,8 @@ Il est possible d'ajouter plusieurs joker dans le mot:
 
 L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion de la requête en plaçant la souris sur le bouton _GO_.
 
+L'utilisation du joker peut être associée à un autre terme. Par exemple, l'expression _Ministry of Labo*r_ peut trouver _Ministry of Labour_ ou _Ministry of Labor_.
+
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
 **Rechercher un fichier par son nom**
@@ -111,8 +113,11 @@ Si l'expression recherchée doit être exactement celle que l'on trouve dans le 
 
 **Opérateurs de recherche**
 
-
-
+Les exemples que nous avons vus étaient du type Term1 Term2 ... TermN où implicitement les termes se succédaient. On peut séparer les termes par les opérateurs suivants
+* _term1 AND term2_ : les documents trouvés possèdent le term1 et le term2. 
+* _term1 OR term2_ : les documents trouvés possèdent le term1 ou le term2
+* _term1 NEAR term2_ : les documents trouvés possèdent le term1 et le term2 et ils sont proches, quelques mots les séparent.
+* _"exact expression" CLOSE "exact expression"_ : les documents trouvés possèdent les deux expressions exacts et elles sont proches, quelques mots les séparent.
 
 
 ![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat14.png)
