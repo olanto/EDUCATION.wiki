@@ -9,6 +9,7 @@
 
 **Les outils**
 * [Le concordancier](How_to_myCAT_TA_FR)
+* [Le Référenceur](How_to_myCAT_QD_FR)
 
 **Administration**
 * [ajouter des documents au corpus](How_to_manage_corpus_FR)
