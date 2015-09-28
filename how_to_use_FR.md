@@ -2,29 +2,19 @@
 
 (Vous avez installé la machine virtuelle sinon voir [>> Installer](How_to_install_FR))
 
-### Gérer l'environnement (Ubuntu)?
+**### Gérer l'environnement (Ubuntu)?**
 
 * Changer/ajouter un clavier [>> ici](Manage_keyboard_FR)
 * Mettre à jour l'environnement de la VM [>> ici](Manage_VBOX_FR)
 
 
+**Comment utiliser myCAT?: démarrage rapide**
+* Ouvrir le dossier de commandes de myCAT
+* Exécuter la commande RESTART.sh
+* mettre le mot de passe dans la console (x)
+* ouvrir le lien du navigateur de myCAT
 
-
-
-
-
-Comment utiliser myCAT?
------------------------
-
-- Ouvrir le dossier de commandes de myCAT
-
-- Exécuter la commande RESTART.sh
-
-- mettre le mot de passe dans la console (x)
-
-- ouvrir le lien du navigateur de myCAT
-
-Comment ajouter des documents dans le concordncier?
+[>> ici](Manage_keyboard_FR)
 
 Comment utiliser myTerm?
 -----------------------
