@@ -47,12 +47,17 @@ La tâche est terminée quand l'écran est rafraichit et affiche le texte avec l
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD4.png)
 
+Les citations sont numérotées [_R1][E1], [R2][E2]_ , ... Le _R_ marque le début de la citation, le _E_ sa fin. Parfois les citations peuvent avoir des termes communs. Le système cherche la plus longue citation, donc nous n'avons pas d'imbrication de citation. En cliquant sur une citation, la liste des documents contenant la citation est affichée. On procédera commme dans le concordancier pour afficher les détails des documents.
+
+Les boutons de navigation << et >> permettent de passer d'une citation à l'autre.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD5.png)
 
+Comme dans le concordancier, nous avons les indications et les boutons de navigation dans le document affiché.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD6.png)
 
+Le bouton _Save _du bandeau principal permet de sauver le document de référencement. Ceci permet de conserver des référencements sans devoir les recalculer. Pour afficher à nouveau le résultat du référencement, il suffit de recharger le document avec le bouton _Browse_.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD7.png)
 
