@@ -16,7 +16,7 @@ Le concordancier est un outil "Web Based". Il est donc accessible comme une page
 
 Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_ Et de choisir une langue pour l'interface (_User Lang_). Pour éviter de créer des images pour chaque langue, nous commentons uniquement l'interface en anglais.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
 
 ### première approche
 
@@ -26,21 +26,21 @@ Le concordancier est extrêmement simple à utiliser: l'utilisateur définit les
 
 Premièrement sélectionnez la langue source et cible proposé dans la liste. Les langues sont spécifiés par la codification ISO-639-1 code:   EN: English   ES: Spanish   FR: French, etc.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat2.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat2.png)
 
 **Spécifier les collections pour la recherche**
 
 A l'ouverture, aucune collection n'est sélectionnée (_No Col._). La recherche se fait sur l'ensemble des documents. En cliquant sur le bouton _No Col._, il est possible de spécifier une ou plusieurs collections pour restreindre la recherche. Par exemple WIPO/PLT.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat3.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat3.png)
 
 En cliquant sur le bouton _Set Selection_, la fenêtre se ferme et le bouton change de nom et indique que des collections sont sélectionnnées (_Col. Set_).
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat4.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat4.png)
 
 On peut sélectionner plusieurs collections. Il faut savoir que l'ordre des "clics" va influencer l'ordre d'affichage des résultats. Les documents appartenant à une collection sélectionner avant une autre seront placés en tête de liste. Ceci permet de donner une préférence à certaines collections.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat5.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat5.png)
 
 Pour supprimer le filtre des collections, il suffit d'ouvrir la boîte des collections et de cliquer sur le bouton _Clear selection_. Pour la suite, on suppose que le filtre n'est pas actif.
 
@@ -49,21 +49,21 @@ Pour supprimer le filtre des collections, il suffit d'ouvrir la boîte des colle
 En entrant _human rights_ dans le champ de la recherche et en cliquant sur le bouton _GO_. On déclenche la recherche pour les langues spécifiées (ici EN->FR). Les documents résultats sont affichés dans la _Hit List_. En cliquant sur un document particulier, il s'affiche dans les deux langues et se positionne sur la première expression rencontrée dans le document source. Le document cible s'aligne sur le même passage (qui peut être mis dans le presse-papier pour être utilisé dans l'édition de traduction)
 
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat6.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat6.png)
 
 Le nombre de documents affichés dans la liste de résultat est limité à 200 (par défaut). Le nom et son chemin peuvent être visualisé en positionnant la souris sur le document. 
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat7.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat7.png)
 
 En cliquant sur le nom du document, on affiche les deux documents côte à côte. le focus est mis sur la première occurrence trouvée de l'expression recherchée. En bas dans la fenêtre de message est affiché le nombre d'occurrences (xx/55 dans notre cas). Les boutons _<<_ et _>>_ permettent de passer d'une occurrence à l'autre.
 
 Dans la figure si dessous, bien que l'utilisateur avait recherché _human rights_, il a sélectionné une autre expression dans le texte source _Fundamental Freedoms_. Il est possible de réaligner les deux documents sur ce passage en utilisant le bouton _Align_.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat8.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat8.png)
 
 Il est aussi possible de faire des recherches à l'intérieur d'un document particulier en utilisant le bouton _Search_ qui affiche un fenêtre pour saisir le texte de la recherche. A nouveau les documents sont alignés si la recherche trouve l'expression. 
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat9.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat9.png)
 
 Dans notre cas, nous avions recherché _human rights instruments_
 
@@ -74,11 +74,11 @@ Les boutons <<, >>, Search, Align, Original sont activables dans le contexte du 
 
 Seul le bouton Save est du coté du document source. Il permet de téléchargé un .zip avec toutes les versions (toutes langues) d'un documents. le nom du .zip est celui du document.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat10.png)
 
 Le contenu du document contient toutes langues disponibles pour ce document.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat11.png)
 
 ### Recherches avancées
 
@@ -99,13 +99,13 @@ L'utilisation du joker est limitée à un seul mot. On peut examiner l'expansion
 
 L'utilisation du joker peut être associée à un autre terme. Par exemple, l'expression _Ministry of Labo*r_ peut trouver _Ministry of Labour_ ou _Ministry of Labor_.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat12.png)
 
 **Rechercher un fichier par son nom**
 
 Si l'on clique sur le bouton GO alors que le champ est vide, le système montre les premiers fichiers du corpus. Dès qu'une expression de recherche commence par /, elle est interprétée comme une recherche sur les noms de fichiers. On utilise aussi le caractère joker (*) pour effectuer les recherches. Dans notre exemple avec _/\*RES\*_, on recherche tous les fichiers qui contiennent _RES_.
 
-![starting VM in VirtualBOx](https://github.com/olanto/EDUCATION/blob/master/image/mycat13.png)
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat13.png)
 
 **Rechercher une expression exact**
 
