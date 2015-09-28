@@ -2,7 +2,7 @@
 
 (Vous avez installé la machine virtuelle sinon voir [>> Installer](How_to_install_FR))
 
-**### Gérer l'environnement (Ubuntu)?**
+** Gérer l'environnement (Ubuntu)?**
 
 * Changer/ajouter un clavier [>> ici](Manage_keyboard_FR)
 * Mettre à jour l'environnement de la VM [>> ici](Manage_VBOX_FR)
@@ -14,7 +14,10 @@
 * mettre le mot de passe dans la console (x)
 * ouvrir le lien du navigateur de myCAT
 
-[>> ici](Manage_keyboard_FR)
+**Pour plus de détail voir:**
+* [Le concordancier](How_to_myCAT_TA_FR)
+* [Le Référenceur](How_to_myCAT_QD_FR)
+
 
 Comment utiliser myTerm?
 -----------------------
