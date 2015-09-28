@@ -25,16 +25,25 @@ le bouton TA permet de retourner au concordancier.
 
 ### Lancer un référencement
 
-télécharger le texte à référencer
+**télécharger le texte à référencer**
 
-réglage des paramètres
+Le document à référencer doit être téléchargé (formats supportés odt, doc, docx, pdf, html et txt-utf8). Le bouton _Browse _permet d'ouvrir la fenêtre de dialogue pour rechercher le document à télécharger. La séléction déclenche la conversion du document. (par défault la taille limite des téléchargements est de 3MB)
 
-lancer le référencement
+**réglage des paramètres**
+
+Avant de lancer le référencement, il convient de spécifier les paramêtres suivants:
+* langue source: la langue du document téléchargé
+* langue cible: la langue dans laquelle le document doit être traduit
+* Eventuellement la collection des documents à examiner (par défaut tous)
+* La longueur minimun des expressions recherchées. La longueur minimun indique que les expressions doivent avoir n termes (au minimum). Les expressions trouvées peuvent être beaucoup plus longues. Les mots outils (stop words) ne sont pas comptés. Donc l'expression "ne sont pas de la" comptent pour 0 termes (si le fichier des mots outils est vide, ils sont tous comptés). On peut faire plusieurs référencement à 3 pour repérer des expressions courtes à 6 pour des expressions plus importantes.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD3.png)
 
+On lance le référencement en cliquant sur le bouton _GO_. Le temps d'attente dépend de la longueur du document à référencer et du nombre de documents dans le corpus.
+
 ### Utiliser le résultat du référencement
 
+La tâche est terminée quand l'écran est rafraichit et affiche le texte avec les expressions référencées en jaune, comme ci-dessous.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD4.png)
 
