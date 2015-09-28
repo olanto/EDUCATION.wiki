@@ -23,7 +23,17 @@ Si vous avez déjà utilisé le concordancier, vous voyez que l'interface prése
 le bouton TA permet de retourner au concordancier.
 
 
+### Lancer un référencement
+
+télécharger le texte à référencer
+
+réglage des paramètres
+
+lancer le référencement
+
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD3.png)
+
+### Utiliser le résultat du référencement
 
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD4.png)
@@ -37,6 +47,7 @@ le bouton TA permet de retourner au concordancier.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD7.png)
 
+### Comprendre les statistiques
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD8.png)
 
