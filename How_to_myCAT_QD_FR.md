@@ -57,14 +57,40 @@ Comme dans le concordancier, nous avons les indications et les boutons de naviga
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD6.png)
 
-Le bouton _Save _du bandeau principal permet de sauver le document de référencement. Ceci permet de conserver des référencements sans devoir les recalculer. Pour afficher à nouveau le résultat du référencement, il suffit de recharger le document avec le bouton _Browse_.
+Le bouton _Save_ du bandeau principal permet de sauver le document de référencement. Ceci permet de conserver des référencements sans devoir les recalculer. Pour afficher à nouveau le résultat du référencement, il suffit de recharger le document avec le bouton _Browse_.
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD7.png)
 
 ### Comprendre les statistiques
 
+L'ensemble des citations sont compilées dans un rapport statistique que l'on trouve en fin de document. La statistique se compose de trois partie:
+
+**Informations générales** qui contiennent:
+* Statistics of document C:\MYCAT\test\test.doc
+* Total number of words: 155
+* Number of references found: 6
+* Number of words found in references: 123 (79,4%)
+* Minimum of consecutive words: 4
+* Collection: All collections
+* Date: Fri Nov 23 12:14:33 CET 2015
+
+**Informations sur les documents de référence**
+
+Par ordre d'importance (les documents contenant le plus de référence), on a un tableau contenant:
+* le nom du document de référence
+* le % de couverture par rapport au document à traduire.
+* les numéros des citations
+
+
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD8.png)
 
+
+**Informations sur les citations**
+
+Par ordre d'importance (les citations les plus longues), on a un tableau contenant:
+* le numéro de la citation
+* le texte de la citation
+* la liste des noms des documents contenant la citation
 
 ![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycatQD9.png)
 
