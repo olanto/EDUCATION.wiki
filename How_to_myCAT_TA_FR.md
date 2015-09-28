@@ -4,11 +4,10 @@ myCAT est un concordancier, c'est-à-dire un moteur de recherche qui, en plus d'
 •L'aligneur de textes affiche et aligne automatiquement les versions source et cible d'un document donné.
 
 ### Comment démarrer myCAT?
-
-•Ouvrir le dossier de commandes de myCAT
-•Exécuter la commande RESTART.sh
-•mettre le mot de passe dans la console (x)
-•ouvrir le lien du navigateur de myCAT
+* Ouvrir le dossier de commandes de myCAT
+* Exécuter la commande RESTART.sh
+* mettre le mot de passe dans la console (x)
+* ouvrir le lien du navigateur de myCAT
 
 ### Accès au concordancier
 
