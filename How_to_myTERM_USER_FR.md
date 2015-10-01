@@ -32,5 +32,36 @@ Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de 
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm9.png)
 
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm10.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm11.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm12.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm13.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm14.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm15.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm16.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm17.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm18.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm19.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm20.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm21.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm22.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm23.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm24.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm25.png)
 
 
