@@ -14,23 +14,23 @@ Le concordancier est un outil "Web Based". Il est donc accessible comme une page
 
 Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_ Et de choisir une langue pour l'interface (_User Lang_). Pour éviter de créer des images pour chaque langue, nous commentons uniquement l'interface en anglais.
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm1.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm1.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm2.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm2.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm3.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm3.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm4.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm4.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm5.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm5.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm6.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm6.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm7.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm7.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm8.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm8.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myterm9.png)
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm9.png)
 
 
 
