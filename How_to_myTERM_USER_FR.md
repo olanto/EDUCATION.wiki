@@ -28,9 +28,13 @@ il est possible d'ajouter des nouvelles langues pour l'interface.
 
 La recherche d'un terme nécessite de fixer la langue source et la langue cible.
 
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm4.png)
+
+La recherche peut être effectuée sur l'ensemble des ressources (glossaires) ou sur une ressource en particulier
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm3.png)
 
-![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm4.png)
+Si les termes sont marqués par un domaine, alors il est aussi possible de restreindre la recherche.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm5.png)
 
