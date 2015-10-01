@@ -10,7 +10,7 @@ myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importe
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm1.png)
 
-### Accès au concordancier
+### Accès au Gestionnaire de terminologie
 
 Le gestionnaire de terminologie est un outil "Web Based". Il est donc accessible comme une page d'un site (En réglant, les paramètres réseau de la machine virtuelle, il est possible de publier l'application sur le réseau et d'accéder à myTERM depuis d'autres postes de travail). L'application est supportée par différent Browser Internet Explorer, Firefox, Chrome, Safari, ...
 
