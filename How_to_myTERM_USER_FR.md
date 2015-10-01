@@ -1,1 +1,20 @@
-x
+# myTERM - Gestionnaire de terminologie
+
+myTERM est un gestionnaire de Terminologie basé sur TBX, permettant d’importer des terminologies selon plusieurs formats. Il permet aussi l'édition de termes. L'importation peut être faite depuis des fichiers TBX,UTX,... l'exportation est effectuée au format TBX.
+
+### Comment démarrer myCAT?
+* Ouvrir le dossier de commandes de myCAT
+* Exécuter la commande RESTART.sh
+* mettre le mot de passe dans la console (x)
+* ouvrir le lien du navigateur de myCAT
+
+### Accès au concordancier
+
+Le concordancier est un outil "Web Based". Il est donc accessible comme une page d'un site (En réglant, les paramètres réseau de la machine virtuelle, il est possible de publier l'application sur le réseau et d'accéder à myCAT depuis d'autres postes de travail). L'application est supportée par différent Browser Internet Explorer, Firefox, Chrome, Safari, ...
+
+Au démarrage, on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre et de replacer les éléments en appuyant sur le bouton _resize_ Et de choisir une langue pour l'interface (_User Lang_). Pour éviter de créer des images pour chaque langue, nous commentons uniquement l'interface en anglais.
+
+![mycat1](https://github.com/olanto/EDUCATION/blob/master/image/mycat1.png)
+
+### première approche
+
