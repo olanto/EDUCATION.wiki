@@ -16,7 +16,17 @@ Le gestionnaire de terminologie est un outil "Web Based". Il est donc accessible
 
 Au démarrage (après avoir entré le mot de passe), on doit voir un écran semblable à celui-ci. Il est possible de redimensionner la fenêtre, en rechargeant la page les éléments se replacent.
 
+l'accès à http://--host-address---/myTerm/ donne accès à la langue par défaut (anglais)
+* http://--host-address---/myTerm?lang=fr donne accès à l'interface en français
+* http://--host-address---/myTerm?lang=en donne accès à l'interface en anglais
+
+il est possible d'ajouter des nouvelles langues pour l'interface.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm2.png)
+
+### Rechercher un terme
+
+La recherche d'un terme nécessite de fixer la langue source et la langue cible.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm3.png)
 
