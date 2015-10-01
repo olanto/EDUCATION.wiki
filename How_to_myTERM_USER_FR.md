@@ -41,6 +41,8 @@ Si les termes sont marqués par un domaine, alors il est aussi possible de restr
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm6.png)
 
+Dans le champ de recherche, on peut mettre l'expression à rechercher
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm7.png)
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm8.png)
