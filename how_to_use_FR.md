@@ -18,16 +18,16 @@
 * [Le concordancier](How_to_myCAT_TA_FR)
 * [Le Référenceur](How_to_myCAT_QD_FR)
 
+**Comment utiliser myTERM?: démarrage rapide**
 
-Comment utiliser myTerm?
------------------------
+* Exécuter la commande RESTART tomcat.sh
+* ouvrir le lien du navigateur de myTerm
+* user:demo password:demo (mode lecture)
+* user:admin password:admin (donne tous les droits)
 
-- Exécuter la commande RESTART tomcat.sh
-
-- ouvrir le lien du navigateur de myTerm
-
-- user:demo password:demo
-- user:admin password:admin
+**Pour plus de détail voir:**
+* [Interroger, Ajouter et Réviser](How_to_myTERM_USER_FR)
+* [Administrer](How_to_myTERM_ADMIN_FR)
 
 
 Comment importer/exporter avec myTerm?
