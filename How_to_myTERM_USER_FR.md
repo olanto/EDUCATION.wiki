@@ -41,9 +41,13 @@ Si les termes sont marqués par un domaine, alors il est aussi possible de restr
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm6.png)
 
-Dans le champ de recherche, on peut mettre l'expression à rechercher
+Dans le champ de recherche, on peut mettre l'expression à rechercher. Ici le % sert de caractère joker. En mettant seulement %, le système rapporte les 1000 premières fiches terminologiques.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm7.png)
+
+Le résultat affiche dans la colonne de gauche la liste des termes qui correspondent aux critères de recherche ainsi que les termes (liés par la langue cible. En cliquant sur un terme, on affiche les détails.
+
+Rappelons qu'une fiche terminologique est associée à un concept qui peut avoir plusieurs termes pour la langue cible et pour la langue source.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm8.png)
 
