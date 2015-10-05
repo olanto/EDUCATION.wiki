@@ -90,9 +90,15 @@ La partie haute de la fiche concerne le concept de la fiche. On peut définir le
 
 Une nouvelle fiche apparaît uniquement avec le terme (à compléter) de la langue source. En utilisant le bouton pour _Add Term_, on peut ajouter les termes pour les autres langues.
 
+Pour éditer un terme déjà existant, il faut utiliser le bouton Edit pour mettre le terme en mode édition.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm16.png)
 
+Le bouton Delete au niveau d'un terme demande une confirmation. Seul le terme concerné est supprimé.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm17.png)
+
+Le bouton Delete au niveau du concept demande une confirmation. Tous les termes concernés sont supprimés.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm18.png)
 
