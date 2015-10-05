@@ -51,15 +51,29 @@ Rappelons qu'une fiche terminologique est associée à un concept qui peut avoir
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm8.png)
 
+### Mettre à jour une fiche terminologique
+
+La rédaction de nouvelle fiche (ou la modification) nécessite que l'utilisateur possède le rôle REDACTOR. Dans ce cas un nouvel onglet apparaît (WorkSpace Espace de travail) et permet la modification.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm9.png)
+
+Il faut à nouveau sélectionner la langue source
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm10.png)
 
+Il faut à nouveau sélectionner la ressource sur laquelle on veut travailler.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm11.png)
+
+La colonne de droite est divisée en deux. La partie inférieure montre les fiches en cours d'élaboration. Les termes édités n'apparaissent plus (ou pas) lors des recherches. Ils sont temporairement la propriété de l'utilisateur.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm12.png)
 
+L'ajout ou la modification d'une fiche se fait de la même manière. On entre le terme dans le champ de recherche et on clique sur le bouton _Add_. Deux cas sont possibles. Aucune entrée existe pour ce terme (comme ci-dessous) et on peut alors créer une nouvelle entrée (bouton Create).
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm13.png)
+
+Ou bien, des entrées existent et elles sont affichées dans la liste. En sélectionnant une entrée, on peut commencer à la modifier.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm14.png)
 
