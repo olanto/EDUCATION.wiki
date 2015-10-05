@@ -73,11 +73,22 @@ L'ajout ou la modification d'une fiche se fait de la même manière. On entre le
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm13.png)
 
-Ou bien, des entrées existent et elles sont affichées dans la liste. En sélectionnant une entrée, on peut commencer à la modifier.
+Deux cas sont possibles. Aucune entrée existe pour ce terme (comme ci-dessous) et on peut alors créer une nouvelle entrée (bouton Create).
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm14.png)
 
+Ou bien, des entrées existent et elles sont affichées dans la liste. En sélectionnant une entrée, on peut commencer à la modifier. Il existe aussi une troisième possibilité. L'entrée existe, mais on veut créer un homonyme pour celle-ci. On utilise alors le bouton bouton _create a new entry_ (homonyme)
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm15.png)
+
+Sur une entrée, on peut modifier, ajouter ou supprimer des termes.
+
+La partie haute de la fiche concerne le concept de la fiche. On peut définir le domaine (la définition et la source de la définition du concept). On y trouve aussi les actions:
+* Save: Sauver toutes les modifications de la fiche.
+* Submit: Soumettre au réviseur la fiche. La fiche disparaît de l'espace de travail et devient visible pour les réviseurs.
+* Delete: Supprimer complètement la fiche.
+
+Une nouvelle fiche apparaît uniquement avec le terme (à compléter) de la langue source. En utilisant le bouton pour _Add Term_, on peut ajouter les termes pour les autres langues.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm16.png)
 
