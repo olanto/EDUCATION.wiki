@@ -102,6 +102,11 @@ Le bouton Delete au niveau du concept demande une confirmation. Tous les termes 
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm18.png)
 
+### Réviser une fiche
+
+Nous avons vu que le rédacteur doit soumettre ses modifications au réviseur. Un nouvelle onglet apparaît pour les utilisateur ayant le rôle _REVISOR_.
+
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm19.png)
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm20.png)
