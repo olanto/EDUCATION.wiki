@@ -93,17 +93,31 @@ On créé l'utililateur Sonja Lang (la créatrice du Toki Pona) avec le rôle RE
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm16.png)
 
-### Associer un utilisateur à une ressource.
+### Associer un utilisateur à une ressource et à ses langues.
 
 Donner un rôle à un utilisateur, lui permet uniquement d'avoir accès aux onglets de l'interface. Il faut encore déterminer ses droits par rapport aux différentes ressources.
 
+Pour que Sonja Lang puisse modifier et réviser la ressource, il lui faut le rôle _REVISOR_
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm17.png)
+
+Pour que Sonja Lang puisse ajouter des termes en anglais et en Toki Pona, il faut aussi indiquer les compétences linguistiques de l'utilisateur.
+
+Un utilisateur peut ajouter des termes uniquement dans les langues qui lui sont attribuées. Mais il peut le faire sur toutes les ressources qui lui sont associées avec le rôle _REDACTOR_ ou _REVISOR_.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm18.png)
 
+En utilisant le bouton logout, on peut se reconnecter avec l'utilisateur Lang et ajouter des termes en Anglais et en Tokipona. Dés que ces termes sont validés, ils seront visibles par tous les utilisateurs.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm19.png)
 
+En se reconnectant avec l'utilisateur demo, on peut constater que la ressource Toki Pona est accessible.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm20.png)
+
+### Remarques
+
+Si on utilise le système dans le publier sur le Web, on peut tout faire avec l'utilisateur Admin. Il faut cependant ajouter les ressources et les langues à cet utilisateur. Il faut se reconnecter après les modifications pour que ces nouveaux droits soient actifs.
 
 
 
