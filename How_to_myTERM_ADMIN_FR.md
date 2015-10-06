@@ -36,9 +36,18 @@ myTerm possède 4 rôles de base:
 * _REVISOR_ : permet de valider la terminologie
 * _ADMIN_ : permet d'administrer la terminologie
 
+Ces rôles sont inclus les uns dans les autres. En possédant le rôle _REVISOR_ automatiquement, on possède les rôles _READER_ et _REDACTOR_. On doit donc uniquement attribuer le rôle plus élevé à un utilisateur.
+
+Commençons avec un exemple. Créons un nouvel utilisateur _demo_ qui peut uniquement consulter la terminologie.
+
+On entre _demo_ dans le champ _email_, on lui attribue le rôle _READER_.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm7.png)
 
+On lui attribue le statut _ACTIVE_. Et on clique sur _ADD_. On confirme la création. (pour raffraichir la liste on appuie sur _Display All_.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm8.png)
+
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm9.png)
 
