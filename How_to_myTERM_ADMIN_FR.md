@@ -38,6 +38,8 @@ myTerm possède 4 rôles de base:
 
 Ces rôles sont inclus les uns dans les autres. En possédant le rôle _REVISOR_ automatiquement, on possède les rôles _READER_ et _REDACTOR_. On doit donc uniquement attribuer le rôle plus élevé à un utilisateur.
 
+### Ajouter un utilisateur
+
 Commençons avec un exemple. Créons un nouvel utilisateur _demo_ qui peut uniquement consulter la terminologie.
 
 On entre _demo_ dans le champ _email_, on lui attribue le rôle _READER_.
@@ -52,11 +54,23 @@ Un nouvel utilisateur s'affiche dans la liste. En cliquant sur les ???, on affic
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm9.png)
 
-En cliquant sur _SAVE_, on finalise notre opération
+En cliquant sur _SAVE_, on finalise notre opération. Par défaut, tout utilisateur actif ayant le rôle _READER _peut examiner les ressources _PUBLIC_. 
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm10.png)
 
+### Ajouter une ressource
+
+On entend par ressource, un ensemble de concepts et termes qui sont gérés de manière similaire. Il existe deux façons d'ajouter une ressource. Par l'interface admin ou en important la ressource.
+
+Créons une ressource, _Tokipona Gloss_ (le tokipona est une langue créée). On définit la règle de confidentialité:
+* _PUBLIC_: La ressource est par défaut visible de tous les utilisateurs
+* _PRIVATE_: La ressource doit être explicitement accordée aux utilisateurs.
+
+A Nouveau avec ADD et Display ALL, on ajoute la ligne dans la liste des ressources.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm11.png)
+
+
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm12.png)
 
