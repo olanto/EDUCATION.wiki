@@ -126,6 +126,7 @@ Le réviseur peut aussi effectuer la révision terme par terme. Les actions sont
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm20.png)
 
+Ces différentes actions sont accompagnées d'une fenêtre de validation permettant au réviseur de valider ou invalider la commande.
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm21.png)
 
