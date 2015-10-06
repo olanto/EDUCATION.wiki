@@ -66,13 +66,15 @@ Créons une ressource, _Tokipona Gloss_ (le tokipona est une langue créée). On
 * _PUBLIC_: La ressource est par défaut visible de tous les utilisateurs
 * _PRIVATE_: La ressource doit être explicitement accordée aux utilisateurs.
 
-A Nouveau avec ADD et Display ALL, on ajoute la ligne dans la liste des ressources.
+A Nouveau avec _ADD_ et _Display ALL_, on ajoute la ligne dans la liste des ressources.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm11.png)
 
-
+En cliquant sur la ressource, on affiche tous les champs et on peut compléter (ou modifier) les informations.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm12.png)
+
+Finir l'action avec _SAVE_.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm13.png)
 
