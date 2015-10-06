@@ -72,13 +72,21 @@ A Nouveau avec _ADD_ et _Display ALL_, on ajoute la ligne dans la liste des ress
 
 En cliquant sur la ressource, on affiche tous les champs et on peut compléter (ou modifier) les informations.
 
+Finir l'action avec _SAVE_.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm12.png)
 
-Finir l'action avec _SAVE_.
+### Ajouter une langue
+
+Le Toki Pona est un nouveau language. On ajoute la langue.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm13.png)
 
+On peut aussi éditer les informations.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm14.png)
+
+
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm15.png)
 
