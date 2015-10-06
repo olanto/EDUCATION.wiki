@@ -48,8 +48,11 @@ On lui attribue le statut _ACTIVE_. Et on clique sur _ADD_. On confirme la créa
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm8.png)
 
+Un nouvel utilisateur s'affiche dans la liste. En cliquant sur les ???, on affiche tous les champs et on peut compléter (ou modifier) l'utilisateur. On lui donne aussi un mot de passe (Attention cette version affiche les mots de passe en clair pour l'administrateur, il convient de ne pas utiliser des mots de passe critiques actifs pour d'autres comptes!).
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm9.png)
+
+En cliquant sur _SAVE_, on finalise notre opération
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm10.png)
 
