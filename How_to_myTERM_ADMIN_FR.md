@@ -86,11 +86,16 @@ On peut aussi éditer les informations.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm14.png)
 
+### Ajoutons un utilisateur pour cette nouvelle ressource
 
-
+On créé l'utililateur Sonja Lang (la créatrice du Toki Pona) avec le rôle REVISOR (mot de passe lang). 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm15.png)
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm16.png)
+
+### Associer un utilisateur à une ressource.
+
+Donner un rôle à un utilisateur, lui permet uniquement d'avoir accès aux onglets de l'interface. Il faut encore déterminer ses droits par rapport aux différentes ressources.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm17.png)
 
