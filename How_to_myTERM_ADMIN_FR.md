@@ -1,16 +1,24 @@
 # myTERM - Administration
 
-![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm1.png)
+Pour pouvoir administrer myTerm, il faut posséder le rôle ADMIN. Par défaut, l'utilisateur admin (mot de passe: admin) possède ce droit. Il est conseillé de changer le mot de passe si myTerm est publié sur le Web.
+
+A l'initialisation, le système possède un seul utilisateur.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm1.png)
 
-![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm1.png)
+Une seule ressource de démonstration
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm2.png)
 
+Quelques langues possibles.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm3.png)
 
+La ressource de démonstration est modifiable par l'utilisateur admin.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm4.png)
+
+L'utilisateur admin peut gérer les langues EN et FR.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm5.png)
 
