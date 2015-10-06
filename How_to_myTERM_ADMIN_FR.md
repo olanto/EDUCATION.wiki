@@ -2,6 +2,8 @@
 
 Pour pouvoir administrer myTerm, il faut posséder le rôle ADMIN. Par défaut, l'utilisateur admin (mot de passe: admin) possède ce droit. Il est conseillé de changer le mot de passe si myTerm est publié sur le Web.
 
+### Juste après l'installation
+
 A l'initialisation, le système possède un seul utilisateur.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm1.png)
@@ -22,7 +24,17 @@ L'utilisateur admin peut gérer les langues EN et FR.
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm5.png)
 
+Et quelques domaines pour effectuer des essais.
+
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm6.png)
+
+### La notion de rôle
+
+myTerm possède 4 rôles de base:
+* _READER_ : donne à la recherche dans la terminologie
+* _REDACTOR_ : permet de modifier la terminologie
+* _REVISOR_ : permet de valider la terminologie
+* _ADMIN_ : permet d'administrer la terminologie
 
 ![mytermadm](https://github.com/olanto/EDUCATION/blob/master/image/myTermAdm7.png)
 
