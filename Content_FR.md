@@ -11,8 +11,9 @@
 * [Le concordancier](How_to_myCAT_TA_FR)
 * [Le Référenceur](How_to_myCAT_QD_FR)
 * Administration
-* * [ajouter des documents au corpus](How_to_manage_corpus_FR)
+ *  [ajouter des documents au corpus](How_to_manage_corpus_FR)
 
 **myTERM (Terminologie)**
 * [Interroger, Ajouter et Réviser](How_to_myTERM_USER_FR)
-* [Administrer](How_to_myTERM_ADMIN_FR)
+* Administration
+ * [Administrer les utilisateurs, ressources, langues, ...](How_to_myTERM_ADMIN_FR)
