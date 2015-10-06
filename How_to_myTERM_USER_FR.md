@@ -106,10 +106,26 @@ Le bouton Delete au niveau du concept demande une confirmation. Tous les termes 
 
 Nous avons vu que le rédacteur doit soumettre ses modifications au réviseur. Un nouvelle onglet apparaît pour les utilisateur ayant le rôle _REVISOR_.
 
+La colonne de droite montre l'ensemble des fiches qui sont à réviser. Il est possible de choisir langue source, la ressource, le domaine pour restreindre cette liste et éventuellement spécifier un critère de recherche (par défaut le champ vide signifie tous les termes)
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm19.png)
 
+En cliquant sur une fiche, le réviseur choisit la fiche à réviser.
+
+Il peut apporter des modifications dans les champs autant au niveau du concept qu'au niveau des termes
+
+Le bandeau supérieur (au niveau du concept) permet d'agir globalement sur la fiche. Les actions sont les suivantes:
+* _APPROVE\_ALL_ (Tout approuver) : Toute la fiche est approuvée avec tous ces termes, la fiche devient visible pour les utilisateurs.
+* _SAVE_ (Sauvegarder) : Les modifications du réviseurs sont sauvegardées.
+* _DISAPPROVE\_ALL_ (Tout rejeter) : La fiche est renvoyée au rédacteur pour être complétée.
+* _ESCAPE_ (sortir) : La fiche est quittée sans modification
+
+Le réviseur peut aussi effectuer la révision terme par terme. Les actions sont les suivantes:
+* _APPROVE_ (approuver) : Le terme est approuvé. Le terme devient visible pour les utilisateurs.
+* _DISAPPROVE_ (rejeter) : Le terme est renvoyé au rédacteur pour être complété.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm20.png)
+
 
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm21.png)
 
