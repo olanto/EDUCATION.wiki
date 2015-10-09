@@ -1,0 +1,23 @@
+### erreurs lors de l'importation d'un TBX
+
+**message:**
+
+_Upload:_
+
+   _File Name: C:\MYTERM\private\FTI_Petrovic_2014.tbx_
+
+   _Resource Name: STUDENT_TBX type: TBX-BASIC_
+
+_try to remove Resource if exist : STUDENT_TBX_
+
+_NO RETURNED VALUES for :STUDENT_TBX_
+
+_This ressource doesnt exist :STUDENT_TBX_
+
+_start loading file : C:\MYTERM\private\FTI_Petrovic_2014.tbx, format:TBX-BASIC_
+
+_**java.io.FileNotFoundException: C:\Users\KMS\Documents\Altova\RR_MapForce_FTI_Asbest\TBXcoreStructV02.dtd (Le chemin d'accès spécifié est introuvable)**_
+
+**Que faire?**
+
+Il faut modifier le chemin du fichier _TBXcoreStructV02.dtd_ pour pointer vers une version existant dans votre système (dans MYTERM/test/... par exemple)
