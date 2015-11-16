@@ -1,4 +1,4 @@
-This page must be translated into English (or review). Use French pages model. Thank you for your contributions
+This page must be translated into English (or reviewed). Use French pages model. Thank you for your contributions
 
 (Have You instal the virtual machine (if no)? [>> Install](How_to_install_EN))
 
