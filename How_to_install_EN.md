@@ -16,19 +16,6 @@ version 2.0: THIS VERSION WILL EVOLVE QUICKLY!  !  Download   ([here](http://srv
 
 ### Decompress
 
-Install Tools
-
-This installation creates a minimum footprint on your computer (very easy to remove). We use a virtual machine in which the tools are preinstalled. The VirtualBox virtualization tool which is supported on Windows, Mac, ...
-
-Download
-
-2.0: PREPARATION IN THIS VERSION VA EVOLVE QUICKLY! Download (here 4Gb) preinstalled content:
-• MyCat: Concordancer and SEO
-• MyTerm: Terminology Management
-• myPREP: Creating TMX
-• OmegaT: the translation Publisher
-
-Decompress
 
 Once the  download is finish, unzip the file. It contains the virtual machine, documentation and VirtualBox virtualization program for Windows (if you have a Mac or other, go to the Oracle site to download the appropriate version:  [virtualbox website](https://www.virtualbox.org/))
 
