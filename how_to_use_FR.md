@@ -39,7 +39,7 @@ Comment importer/exporter avec myTerm?
 
 - Utiliser la console d'importation
 
-Comment utiliser myTerm?
+Comment utiliser myPREP?
 -----------------------
 
 - avoir préparer le corpus avec myCAT
