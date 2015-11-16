@@ -10,7 +10,7 @@ Sur cette plate-forme TAO, nous avons réuni un ensemble de logiciels libres (my
 
 L'idée étant aussi que chaque traduction vient enrichir le corpus existant et donc facilitera la prochaine traduction.
 
-Nous avons réuni sur dans cet environnement des outils qui sont utilisés quotidiennement dans de grande organisation.
+Nous avons réuni sur dans cet environnement des outils qui sont utilisés quotidiennement dans de grandes organisations.
 
 ### myCAT - Concordancier et Référencement
 
