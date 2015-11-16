@@ -2,7 +2,7 @@ This page must be translated into English (or review). Use French pages model. T
 
 (Have You instal the virtual machine (if no)? [>> Install](How_to_install_EN))
 
-** Manage the environment (Ubuntu)?**
+**Manage the environment (Ubuntu)?**
 
 * Change / add a keyboard [>> here](Manage_keyboard_EN)
 * Update the VM environment [>> here](Manage_VBOX_EN)
