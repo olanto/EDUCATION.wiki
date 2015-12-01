@@ -1,3 +1,32 @@
+# myTERM - Importer et Exporter et gérer les ressources
+
+Pour pouvoir administrer myTerm, il faut posséder le rôle ADMIN. Par défaut, l'utilisateur admin (mot de passe: admin) possède ce droit. Il est conseillé de changer le mot de passe si myTerm est publié sur le Web.
+
+### Importer des formats XML (TBX)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp1.png)
+
+### Importer des formats autres
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp2.png)
+
+### Exporter au format TBX
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp3.png)
+
+### Supprimer une ressource
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp4.png)
+
+### Fusionner une ressource
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp5.png)
+
+### Exporter dans un format lisible
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
+
+
 ### erreurs lors de l'importation d'un TBX
 
 **message:**
