@@ -2,8 +2,14 @@
 
 Un outil d'administration (utilisable sur le serveur) permet de gérer directement la base de données.
 
+**Comment démarrer la console d'importation/exportation?**
+* Ouvrir le dossier de commandes de myTerm
+* Exécuter la commande ImportExport.sh
+* Utiliser la console d'importation
+
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp0.png)
 
+La console comporte un ensemble d'onglet pour chaque opération
 
 ### Importer des formats XML (TBX)
 
