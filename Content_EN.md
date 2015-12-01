@@ -19,3 +19,4 @@ This page must be translated into English (or reviewed). Use French pages model.
 * [Query , Add Terms and Review](How_to_myTERM_USER_EN)
 * Administration
  * [Manage users, resources, languages, ...](How_to_myTERM_ADMIN_EN)
+ * [Import/Export,...](How_to_myTERM_IMPEXP_EN)
