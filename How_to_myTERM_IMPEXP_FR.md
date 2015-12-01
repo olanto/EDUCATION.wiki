@@ -1,6 +1,9 @@
 # myTERM - Importer et Exporter et gérer les ressources
 
-Pour pouvoir administrer myTerm, il faut posséder le rôle ADMIN. Par défaut, l'utilisateur admin (mot de passe: admin) possède ce droit. Il est conseillé de changer le mot de passe si myTerm est publié sur le Web.
+Un outil d'administration (utilisable sur le serveur) permet de gérer directement la base de données.
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp0.png)
+
 
 ### Importer des formats XML (TBX)
 
