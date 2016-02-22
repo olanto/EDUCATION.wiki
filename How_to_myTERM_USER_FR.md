@@ -185,19 +185,19 @@ permet de modifier le paramètrage par default.
 ### exemples
 
 #### link:
-\[\[link/tuning mysql.txt]] --> <A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt</A>.
-\[\[link/tuning mysql.txt|optimise]] --> <A href="documents/tuning mysql.txt" target="_blank">optimise</A>.
-\[\[link!http://www.w3.org/]] --> <A href="http://www.w3.org/" target="_blank">http://www.w3.org/</A>.
-\[\[link!http://www.w3.org/|W3C Web site]] --> <A href="http://www.w3.org/" target="_blank">W3C Web site</A>.
+\[\[link/tuning mysql.txt]] --> \<A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt\</A>.
+\[\[link/tuning mysql.txt|optimise]] --> \<A href="documents/tuning mysql.txt" target="_blank">optimise\</A>.
+\[\[link!http://www.w3.org/]] --> \<A href="http://www.w3.org/" target="_blank">http://www.w3.org/\</A>.
+\[\[link!http://www.w3.org/|W3C Web site]] --> \<A href="http://www.w3.org/" target="_blank">W3C Web site\</A>.
 
 
  how to include images:
-\[\[images/volcan.jpg]] --> <IMG SRC="/images/volcan.jpg" width="200">
-\[\[images!http:localhost:8080/images/volcan.jpg]] --> <IMG SRC="http:localhost:8080/images/volcan.jpg"  width="200">
-\[\[images/volcan.jpg|parameters]] <IMG SRC="/images/volcan.jpg" parameters>
-\[\[images/volcan.jpg|width="120"]] <IMG SRC="/images/volcan.jpg" width="120">
+\[\[images/volcan.jpg]] --> \<IMG SRC="/images/volcan.jpg" width="200"/>
+\[\[images!http:localhost:8080/images/volcan.jpg]] --> \<IMG SRC="http:localhost:8080/images/volcan.jpg" width="200"/>
+\[\[images/volcan.jpg|parameters]] \<IMG SRC="/images/volcan.jpg" parameters/>
+\[\[images/volcan.jpg|width="120"]] \<IMG SRC="/images/volcan.jpg" width="120"/>
  how to include sounds:
-\[\[sounds/sound.mp3]] --> <AUDIO src="/sounds/sound.mp3" autostart="false" controls="true">Your browser does not support the <code>audio</code> element.</audio>
+\[\[sounds/sound.mp3]] --> \<AUDIO src="/sounds/sound.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
 
 
 
