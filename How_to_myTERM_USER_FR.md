@@ -164,15 +164,25 @@ Le rendu du lien est exécuté quand la fiche est révisée. Les sons et les vid
 
 ### Syntaxe des liens
 
-'\[\[' media ('/'|'!') url ['|' parameters   ] ']]'
+##'\[\[' media ('/'|'!') url ['|' parameters   ] ']]'**
 
+## 4 types de media:
 
-Il existe 4 types de ressources:
-
-* liens: \[\[links/tuning mysql.txt]]
+* links: \[\[links/tuning mysql.txt]]
 * images: \[\[images/volcan.jpg]]
-* sons: \[\[sounds/sound.mp3]]
+* sounds: \[\[sounds/sound.mp3]]
 * vidéos: \[\[videos/big_buck_bunny_720p_1mb.mp4]]
+
+##('/'|'!') url : interne ou externe
+
+* / : indique que la ressource est interne (chemin dans le serveur de myTerm)
+* ! : indique que la ressource est interne (chemin vers un serveur autre)
+
+##['|' parameters ] paramètres optionnels
+
+
+
+
 
 
 
