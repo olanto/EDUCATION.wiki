@@ -154,9 +154,30 @@ Il existe 4 types de ressources:
 * sons: \[\[sounds/sound.mp3]]
 * vidéos: \[\[videos/big_buck_bunny_720p_1mb.mp4]]
 
+Ces liens sont insérés directement dans les champs décrivant le concept ou les termes. On voit ici que l'on peut insérer plusieurs liens pour une même fiche.
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/mytermMedia1.png)
 
+Le rendu du lien est exécuté quand la fiche est révisée. Les sons et les vidéos sont directement accessible avec le dispositif du navigateur.  
+
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/mytermMedia2.png)
+
+### Syntaxe des liens
+
+'\[\[' media ('/'|'!') url ['|' parameters   ] ']]'
+
+
+Il existe 4 types de ressources:
+
+* liens: \[\[links/tuning mysql.txt]]
+* images: \[\[images/volcan.jpg]]
+* sons: \[\[sounds/sound.mp3]]
+* vidéos: \[\[videos/big_buck_bunny_720p_1mb.mp4]]
+
+
+
+
+
 
 
 
