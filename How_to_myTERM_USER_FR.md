@@ -143,12 +143,22 @@ Ces différentes actions sont accompagnées d'une fenêtre de validation permett
 
 Il est possible d'ajouter des informations (liens, images, sons, vidéos) dans la description de la fiche.
 
-<h3>external link</h3>
-[[links/tuning mysql.txt]]
-<h3>images link</h3>
-[[images/volcan.jpg]]
-<h3>sounds link</h3>
-[[sounds/sound.mp3]]
-<h3>videos link</h3>
-[[videos/big_buck_bunny_720p_1mb.mp4]]
+Dans l'exemple suivant, on voit comment constituer une terminologie pour la langue signée (langage des sourds) pour en insérant des vidéos.
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/mytermMedia3.png)
+
+Il existe 4 types de ressources:
+
+* liens: \[\[links/tuning mysql.txt]]
+* images: \[\[images/volcan.jpg]]
+* sons: \[\[sounds/sound.mp3]]
+* vidéos: \[\[videos/big_buck_bunny_720p_1mb.mp4]]
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/mytermMedia1.png)
+
+![myterm](https://github.com/olanto/EDUCATION/blob/master/image/mytermMedia2.png)
+
+
+
+
 
