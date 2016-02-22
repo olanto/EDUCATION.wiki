@@ -139,3 +139,16 @@ Ces différentes actions sont accompagnées d'une fenêtre de validation permett
 ![myterm](https://github.com/olanto/EDUCATION/blob/master/image/myTerm25.png)
 
 
+### Ajouter des liens ou des medias dans une fiche terminologique
+
+Il est possible d'ajouter des informations (liens, images, sons, vidéos) dans la description de la fiche.
+
+<h3>external link</h3>
+[[links/tuning mysql.txt]]
+<h3>images link</h3>
+[[images/volcan.jpg]]
+<h3>sounds link</h3>
+[[sounds/sound.mp3]]
+<h3>videos link</h3>
+[[videos/big_buck_bunny_720p_1mb.mp4]]
+
