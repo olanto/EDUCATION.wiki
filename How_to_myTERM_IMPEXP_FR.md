@@ -43,15 +43,30 @@ La console comporte un ensemble d'onglet pour chaque opération
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+### exemple de fichier position (csv)
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp9.png)
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+### modèle positionnel (csv)
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp10.png)
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+### modèle positionnel utx (csv)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp11.png)
+
+### fichier exporté tbx
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp12.png)
+
+### fichier exporté lisible
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp13.png)
+
+
+### feuille de style pour le fichier exporté lisible 
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp14.png)
 
 
 
