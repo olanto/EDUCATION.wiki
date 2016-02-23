@@ -35,7 +35,7 @@ Les paramètres à fournir sont:
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp2.png)
 
-**Exemple de modèle PREFIX
+**Exemple de modèle PREFIX**
 
 Le fichier suivant est un exemple de fichier préfixé. En l'examinant attentivement, il est possible 
 
@@ -44,6 +44,21 @@ Le fichier suivant est un exemple de fichier préfixé. En l'examinant attentive
 En l'examinant attentivement, il est possible de définir le modèle suivant.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+**Exemple de modèle POSFIX**
+¨
+Ceci est un exemple de terminologie dans un fichier utilisant des colonnes.
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp9.png)
+
+On associera pour chaque colonne un champ de myTERM
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp10.png)
+
+Le modèle positionnel suivant montre comment un fichier au format UTX [http://www.aamt.info/english/utx/] peut être chargé 
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp11.png)
+
 
 
 ### Exporter au format TBX
@@ -62,18 +77,6 @@ En l'examinant attentivement, il est possible de définir le modèle suivant.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
 
-
-### exemple de fichier position (csv)
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp9.png)
-
-### modèle positionnel (csv)
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp10.png)
-
-### modèle positionnel utx (csv)
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp11.png)
 
 ### fichier exporté tbx
 
