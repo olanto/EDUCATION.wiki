@@ -25,7 +25,7 @@ Les paramètres à fournir sont:
 
 ### Importer d'autres formats 
 
-Il existe beaucoup de terminologies qui ne sont pas au format xml. Nous avons identifié deux grandes familles celles qui sont sous forme de texte avec des préfixes. Et celles qui sont formatées avec des colonnes. Il est possible de décrire dans un fichier, le modèle permettant de faire l'association des champs avec les noms des champs de myTERM.
+Il existe beaucoup de terminologies qui ne sont pas au format xml. Nous avons identifié deux grandes familles celles qui sont sous forme de texte avec des préfixes. Et celles qui sont formatées avec des colonnes. Il est possible de décrire dans un fichier, le modèle permettant de faire l'association des champs avec les noms des champs de myTERM. (Une description complète des modèles doit être faite!)
 
 Les paramètres à fournir sont:
 * nom du fichier à charger
@@ -59,13 +59,26 @@ Le modèle positionnel suivant montre comment un fichier au format UTX [http://w
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp11.png)
 
-
-
 ### Exporter au format TBX
+
+Cette page permet d'exporter une ressource au format TBX.
+
+Les paramètres à fournir sont:
+* nom du fichier exporté
+* nom de la ressource dans myTERM à exporter.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp3.png)
 
+exemple du contenu du fichier exporté
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp12.png)
+
 ### Supprimer une ressource
+
+Cette page permet de supprimer une ressource. Pour que la suppression soit possible, il faut supprimer tous les utilisateurs associés à cette ressource (mode admin)
+
+Les paramètres à fournir sont:
+* nom de la ressource dans myTERM à supprimer.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp4.png)
 
@@ -78,23 +91,14 @@ Le modèle positionnel suivant montre comment un fichier au format UTX [http://w
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
 
 
-### fichier exporté tbx
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp12.png)
 
 ### fichier exporté lisible
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp13.png)
 
-
 ### feuille de style pour le fichier exporté lisible 
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp14.png)
-
-
-
-
-
 
 ### erreurs lors de l'importation d'un TBX
 
