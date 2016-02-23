@@ -83,20 +83,30 @@ Les paramètres à fournir sont:
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp4.png)
 
 ### Fusionner une ressource
+Il est possible de fusionner une ressource dans une autre. Les concepts et les termes de la ressource fusionnée sont transféré dans la ressource cible.
+
+Les paramètres à fournir sont:
+* nom de la ressource à fusionner dans myTERM.
+* nom de la ressource cible dans myTERM.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp5.png)
 
 ### Exporter dans un format lisible
 
+Il est possible d'exporter toute une ressource sous un format lisible dans un seul fichier.
+
+Les paramètres à fournir sont:
+* nom du fichier.
+* nom de la ressource à exporter dans myTERM.
+* langue des libellés (EN, FR, ...).
+
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
 
-
-
-### fichier exporté lisible
+Aperçu d'un export lisible.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp13.png)
 
-### feuille de style pour le fichier exporté lisible 
+l'apparence des champs de l'export est piloté par un fichier css qui peut-être modifié par l'utilisateur.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp14.png)
 
