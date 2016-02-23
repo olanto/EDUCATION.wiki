@@ -176,19 +176,23 @@ Le rendu du lien est exécuté quand la fiche est révisée. Les sons et les vid
 ###('/'|'!') url : interne ou externe
 
 * / : indique que la ressource est interne (chemin dans le serveur de myTerm)
-* ! : indique que la ressource est interne (chemin vers un serveur autre)
+* ! : indique que la ressource est externe (chemin vers un serveur autre)
 
 ###['|' parameters ] paramètres optionnels
 
-permet de modifier le paramètrage par default.
+permet de modifier le paramètrage par défaut.
 
 ### exemples
 
-#### link:
-\[\[link/tuning mysql.txt]] --> \<A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt\</A>.
-\[\[link/tuning mysql.txt|optimise]] --> \<A href="documents/tuning mysql.txt" target="_blank">optimise\</A>.
-\[\[link!http://www.w3.org/]] --> \<A href="http://www.w3.org/" target="_blank">http://www.w3.org/\</A>.
-\[\[link!http://www.w3.org/|W3C Web site]] --> \<A href="http://www.w3.org/" target="_blank">W3C Web site\</A>.
+#### Liens:
+
+* Lien interne sans paramètre: \[\[link/tuning mysql.txt]] --> \<A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt\</A>.
+
+* Lien interne avec paramètre: \[\[link/tuning mysql.txt|optimise]] --> \<A href="documents/tuning mysql.txt" target="_blank">optimise\</A>.
+
+* Lien externe sans paramètre: \[\[link!http://www.w3.org/]] --> \<A href="http://www.w3.org/" target="_blank">http://www.w3.org/\</A>.
+
+* Lien externe avec paramètre: \[\[link!http://www.w3.org/|W3C Web site]] --> \<A href="http://www.w3.org/" target="_blank">W3C Web site\</A>.
 
 
  how to include images:
