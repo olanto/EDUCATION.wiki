@@ -13,6 +13,14 @@ La console comporte un ensemble d'onglet pour chaque opération
 
 ### Importer des formats XML (TBX)
 
+Cette page permet l'importation des fichiers au format XML. Les formats supportés sont:
+* TBX-BASIC 
+* XDXF [https://en.wikipedia.org/wiki/XDXF]
+
+Les paramètres à fournir sont:
+* nom du fichier à charger
+* nom de la ressource dans myTERM après chargement.
+
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp1.png)
 
 ### Importer des formats autres
