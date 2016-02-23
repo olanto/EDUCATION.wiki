@@ -15,6 +15,7 @@
 
 **myTERM (Terminologie)**
 * [Interroger, Ajouter et Réviser](How_to_myTERM_USER_FR)
+* [Ajouter des liens, images, sons et vidéos](How_to_myTERM_MEDIA_FR)
 * Administration
  * [Administrer les utilisateurs, ressources, langues, ...](How_to_myTERM_ADMIN_FR)
  * [Importer/Exporter,...](How_to_myTERM_IMPEXP_FR)
