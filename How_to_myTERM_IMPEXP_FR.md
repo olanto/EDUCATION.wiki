@@ -23,9 +23,28 @@ Les paramètres à fournir sont:
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp1.png)
 
-### Importer des formats autres
+### Importer d'autres formats 
+
+Il existe beaucoup de terminologies qui ne sont pas au format xml. Nous avons identifié deux grandes familles celles qui sont sous forme de texte avec des préfixes. Et celles qui sont formatées avec des colonnes. Il est possible de décrire dans un fichier, le modèle permettant de faire l'association des champs avec les noms des champs de myTERM.
+
+Les paramètres à fournir sont:
+* nom du fichier à charger
+* nom du modèle
+* le type du modèle
+* nom de la ressource dans myTERM après chargement.
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp2.png)
+
+**Exemple de modèle PREFIX
+
+Le fichier suivant est un exemple de fichier préfixé. En l'examinant attentivement, il est possible 
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp7.png)
+
+En l'examinant attentivement, il est possible de définir le modèle suivant.
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
 
 ### Exporter au format TBX
 
@@ -43,13 +62,6 @@ Les paramètres à fournir sont:
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
 
-### fichier à charger
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp7.png)
-
-### modèle préfixe
-
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
 
 ### exemple de fichier position (csv)
 
