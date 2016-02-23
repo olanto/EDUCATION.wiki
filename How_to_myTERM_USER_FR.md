@@ -208,7 +208,11 @@ permet de modifier le paramètrage par défaut.
 
 * Son interne sans paramètre: \[\[sounds/sound.mp3]] --> \<AUDIO src="/sounds/sound.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
 
+* Son interne avec paramètre: \[\[sounds/sound.mp3|autostart="true" controls="true"]] --> \<AUDIO src="/sounds/sound.mp3" autostart="true" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
+
 * Son externe sans paramètre: \[\[sounds!http://music.org/bach.mp3]] --> \<AUDIO src="http://music.org/bach.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
+
+* Son externe avec paramètre: \[\[sounds!http://music.org/bach.mp3|autostart="true"]] --> \<AUDIO src="http://music.org/bach.mp3" autostart="true">Your browser does not support the \<code>audio\</code> element.\</audio>
 
 #### videos:
 
