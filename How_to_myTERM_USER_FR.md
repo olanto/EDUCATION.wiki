@@ -200,13 +200,17 @@ permet de modifier le paramètrage par défaut.
 
 * Image interne avec paramètre: \[\[images/volcan.jpg|width="120"]] --> \<IMG SRC="/images/volcan.jpg" parameters/>
 
-* Image externe sans paramètre: \[\[images!http:localhost:8080/images/volcan.jpg]] --> \<IMG SRC="http:localhost:8080/images/volcan.jpg" width="200"/>
+* Image externe sans paramètre: \[\[images!http://localhost:8080/images/volcan.jpg]] --> \<IMG SRC="http://localhost:8080/images/volcan.jpg" width="200"/>
 
-* Image externe avec paramètre: \[\[images!http:localhost:8080/images/volcan.jpg|width="220"]] --> \<IMG SRC="http:localhost:8080/images/volcan.jpg" width="120"/>
+* Image externe avec paramètre: \[\[images!http://localhost:8080/images/volcan.jpg|width="220"]] --> \<IMG SRC="http://localhost:8080/images/volcan.jpg" width="120"/>
 
- how to include sounds:
-\[\[sounds/sound.mp3]] --> \<AUDIO src="/sounds/sound.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
+#### Sons:
 
+* Son interne sans paramètre: \[\[sounds/sound.mp3]] --> \<AUDIO src="/sounds/sound.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
+
+* Son externe sans paramètre: \[\[sounds!http://music.org/bach.mp3]] --> \<AUDIO src="http://music.org/bach.mp3" autostart="false" controls="true">Your browser does not support the \<code>audio\</code> element.\</audio>
+
+#### videos:
 
 
 
