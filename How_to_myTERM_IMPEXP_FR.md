@@ -1,4 +1,4 @@
-# myTERM - Importer et Exporter et gérer les ressources
+# myTERM - Importer, exporter et gérer les ressources
 
 Un outil d'administration (utilisable sur le serveur) permet de gérer directement la base de données.
 
