@@ -182,7 +182,7 @@ Le rendu du lien est exécuté quand la fiche est révisée. Les sons et les vid
 
 permet de modifier le paramètrage par défaut.
 
-### exemples
+### exemples avec expression html
 
 #### Liens:
 
@@ -216,6 +216,13 @@ permet de modifier le paramètrage par défaut.
 
 #### videos:
 
+* Vidéo interne sans paramètre: \[\[videos/big_buck_bunny_720p_1mb.mp4]] --> \<VIDEO SRC="/videos/big_buck_bunny_720p_1mb.mp4"  width="400" height="300" autostart="false" controls="true" >\</VIDEO>
+
+* Vidéo interne avec paramètre: \[\[videos/big_buck_bunny_720p_1mb.mp4|width="200" height="150" autostart="true" controls="true"]] --> \<VIDEO SRC="/videos/big_buck_bunny_720p_1mb.mp4"  width="200" height="150" autostart="true" controls="true" >\</VIDEO>
+
+* Vidéo externe sans paramètre: \[\[videos!http://video.org/action.mp4]] --> \<VIDEO SRC="http://video.org/action.mp4"  width="400" height="300" autostart="false" controls="true" >\</VIDEO>
+
+* Vidéo externe avec paramètre: \[\[videos!http://video.org/action.mp4|width="200" height="150" autostart="true" controls="true"]] --> \<VIDEO SRC="http://video.org/action.mp4"  width="200" height="150" autostart="true" controls="true" >\</VIDEO>
 
 
 
