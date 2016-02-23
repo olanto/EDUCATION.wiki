@@ -35,6 +35,28 @@ La console comporte un ensemble d'onglet pour chaque opération
 
 ![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
 
+### fichier à charger
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp7.png)
+
+### modèle préfixe
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp8.png)
+
+
+
+
+
 
 ### erreurs lors de l'importation d'un TBX
 
