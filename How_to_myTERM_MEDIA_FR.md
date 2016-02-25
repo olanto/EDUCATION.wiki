@@ -85,12 +85,12 @@ permet de modifier le paramètrage par défaut.
 
 ### documents sur le serveur?
 
-Dans le dossier d'installation MYTERM, il y a un sous-dossier includehtmltag. Celui-ci contient 4 dossiers:
-* links
-* images
-* sounds
-* videos
+Dans le dossier d'installation _MYTERM_, il y a un sous-dossier _includehtmltag_. Celui-ci contient 4 dossiers:
+* _links_
+* _images_
+* _sounds_
+* _videos_
 qui contiendront les documents à afficher.
 
-le dossier _add_to_catalina_host contient les chemins virtuels. Les fichiers xml doivent être ajouter dans la configuration de la tomcat. Il est possible de déplacer ces chemins dans d'autres répertoires.
+le dossier _\_add_to_catalina_host_ contient les chemins virtuels. Les fichiers _xml_ doivent être ajouter dans la configuration de la tomcat. Il est possible de déplacer ces chemins dans d'autres répertoires.
 
