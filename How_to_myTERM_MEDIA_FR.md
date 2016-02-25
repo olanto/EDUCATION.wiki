@@ -92,5 +92,5 @@ Dans le dossier d'installation _MYTERM_, il y a un sous-dossier _includehtmltag_
 * _videos_
 qui contiendront les documents à afficher.
 
-le dossier _\_add_to_catalina_host_ contient les chemins virtuels. Les fichiers _xml_ doivent être ajouter dans la configuration de la tomcat. Il est possible de déplacer ces chemins dans d'autres répertoires.
+le dossier _\_add_to_catalina_host_ contient les chemins virtuels. Les fichiers _xml_ doivent être ajoutés dans la configuration de la tomcat. Il est possible de déplacer ces chemins dans d'autres répertoires.
 
