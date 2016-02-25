@@ -100,7 +100,7 @@ Les paramètres à fournir sont:
 * nom de la ressource à exporter dans myTERM.
 * langue des libellés (EN, FR, ...).
 
-![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png)
+![mytermimpexp](https://github.com/olanto/EDUCATION/blob/master/image/mytermImpExp6.png) 
 
 Aperçu d'un export lisible.
 
