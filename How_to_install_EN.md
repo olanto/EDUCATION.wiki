@@ -7,7 +7,7 @@ The virtualization tool (VirtualBox) is supported on Windows, Mac, ...
 
 ### Download
 
-version 2.0: THIS VERSION WILL EVOLVE QUICKLY!  !  Download   ([here](http://srv3.olanto.org/download/education/OlantoForEducation-2.0.7z) 4Gb)  preinstalled content:
+version 2.2: THIS VERSION WILL EVOLVE QUICKLY!  !  Download   ([here](http://srv3.olanto.org/download/education/OlantoForEducation-2.2.7z) 4Gb)  preinstalled content:
 
 * myCAT: Concordancer and Finding References
 * myTERM: Terminology Management
