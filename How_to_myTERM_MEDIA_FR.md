@@ -45,13 +45,13 @@ permet de modifier le paramètrage par défaut.
 
 #### Liens:
 
-* Lien interne sans paramètre: \[\[link/tuning mysql.txt]] --> \<A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt\</A>.
+* Lien interne sans paramètre: \[\[links/tuning mysql.txt]] --> \<A href="documents/tuning mysql.txt" target="_blank">tuning mysql.txt\</A>.
 
-* Lien interne avec paramètre: \[\[link/tuning mysql.txt|optimise]] --> \<A href="documents/tuning mysql.txt" target="_blank">optimise\</A>.
+* Lien interne avec paramètre: \[\[links/tuning mysql.txt|optimise]] --> \<A href="documents/tuning mysql.txt" target="_blank">optimise\</A>.
 
-* Lien externe sans paramètre: \[\[link!http://www.w3.org/]] --> \<A href="http://www.w3.org/" target="_blank">http://www.w3.org/ \</A>.
+* Lien externe sans paramètre: \[\[links!http://www.w3.org/]] --> \<A href="http://www.w3.org/" target="_blank">http://www.w3.org/ \</A>.
 
-* Lien externe avec paramètre: \[\[link!http://www.w3.org/|W3C Web site]] --> \<A href="http://www.w3.org/" target="_blank">W3C Web site \</A>.
+* Lien externe avec paramètre: \[\[links!http://www.w3.org/|W3C Web site]] --> \<A href="http://www.w3.org/" target="_blank">W3C Web site \</A>.
 
 #### Images:
 
